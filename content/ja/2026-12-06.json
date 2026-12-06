@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-06",
+  "lang": "ja",
+  "summary": "",
+  "builderInsights": [
+    {
+      "id": "steipete-2026-12-06",
+      "source": "X",
+      "authorName": "Peter Steinberger",
+      "authorHandle": "steipete",
+      "authorBio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "title": "Peter Steinberger",
+      "suggestedTitle": "",
+      "suggestedSummary": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6\n\n/r/dot/claw,grokbot or whatever you use these days.\n\nYou can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "tweets": [
+        {
+          "url": "https://x.com/steipete/status/2129344796506657146",
+          "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+          "likes": 1593,
+          "retweets": 31
+        },
+        {
+          "url": "https://x.com/steipete/status/2129332031926800569",
+          "text": "/r/dot/claw,grokbot or whatever you use these days.",
+          "likes": 8,
+          "retweets": 1
+        },
+        {
+          "url": "https://x.com/steipete/status/2129331569391550546",
+          "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+          "likes": 263,
+          "retweets": 20
+        }
+      ],
+      "publishedAt": "2026-12-05T22:38:55.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "joshwoodward-2026-12-06",
+      "source": "X",
+      "authorName": "Josh Woodward",
+      "authorHandle": "joshwoodward",
+      "authorBio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "title": "Josh Woodward",
+      "suggestedTitle": "",
+      "suggestedSummary": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+      "tweets": [
+        {
+          "url": "https://x.com/joshwoodward/status/2129386299610267982",
+          "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+          "likes": 788,
+          "retweets": 31
+        }
+      ],
+      "publishedAt": "2026-12-06T01:23:50.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "garrytan-2026-12-06",
+      "source": "X",
+      "authorName": "Garry Tan",
+      "authorHandle": "garrytan",
+      "authorBio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "title": "Garry Tan",
+      "suggestedTitle": "",
+      "suggestedSummary": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf\n\nBring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+      "tweets": [
+        {
+          "url": "https://x.com/garrytan/status/2129401771231785389",
+          "text": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+          "likes": 597,
+          "retweets": 21
+        },
+        {
+          "url": "https://x.com/garrytan/status/2129401196611793354",
+          "text": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+          "likes": 486,
+          "retweets": 33
+        }
+      ],
+      "publishedAt": "2026-12-06T02:25:19.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "AmandaAskell-2026-12-06",
+      "source": "X",
+      "authorName": "Amanda Askell",
+      "authorHandle": "AmandaAskell",
+      "authorBio": "Philosopher & ethicist trying to make AI be good @AnthropicAI.\nPersonal account. All opinions come from my training data.",
+      "title": "Amanda Askell",
+      "suggestedTitle": "",
+      "suggestedSummary": "I've been heads down for a bit, what did I miss?",
+      "tweets": [
+        {
+          "url": "https://x.com/AmandaAskell/status/2129255966562722047",
+          "text": "I've been heads down for a bit, what did I miss?",
+          "likes": 526,
+          "retweets": 9
+        }
+      ],
+      "publishedAt": "2026-12-05T16:45:56.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "adityaag-2026-12-06",
+      "source": "X",
+      "authorName": "Aditya Agarwal",
+      "authorHandle": "adityaag",
+      "authorBio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "title": "Aditya Agarwal",
+      "suggestedTitle": "",
+      "suggestedSummary": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+      "tweets": [
+        {
+          "url": "https://x.com/adityaag/status/2129159307354931521",
+          "text": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+          "likes": 347,
+          "retweets": 40
+        }
+      ],
+      "publishedAt": "2026-12-05T10:21:51.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "sama-2026-12-06",
+      "source": "X",
+      "authorName": "Sam Altman",
+      "authorHandle": "sama",
+      "authorBio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "title": "Sam Altman",
+      "suggestedTitle": "",
+      "suggestedSummary": "The little dot that could: https://t.co/7HH3cayq3f\n\nThis is an interesting phenomenon: https://t.co/yKbrVCZbX3\n\nVery much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+      "tweets": [
+        {
+          "url": "https://x.com/sama/status/2129317661616337322",
+          "text": "The little dot that could: https://t.co/7HH3cayq3f",
+          "likes": 359,
+          "retweets": 6
+        },
+        {
+          "url": "https://x.com/sama/status/2129287327281508447",
+          "text": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+          "likes": 4609,
+          "retweets": 159
+        },
+        {
+          "url": "https://x.com/sama/status/2129286759980941733",
+          "text": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+          "likes": 11306,
+          "retweets": 384
+        }
+      ],
+      "publishedAt": "2026-12-05T20:51:05.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "amasad-2026-12-06",
+      "source": "X",
+      "authorName": "Amjad Masad",
+      "authorHandle": "amasad",
+      "authorBio": "ceo @replit. civilizationist",
+      "title": "Amjad Masad",
+      "suggestedTitle": "",
+      "suggestedSummary": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+      "tweets": [
+        {
+          "url": "https://x.com/amasad/status/2129380162903130561",
+          "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+          "likes": 189,
+          "retweets": 8
+        }
+      ],
+      "publishedAt": "2026-12-06T00:59:27.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "rauchg-2026-12-06",
+      "source": "X",
+      "authorName": "Guillermo Rauch",
+      "authorHandle": "rauchg",
+      "authorBio": "@vercel CEO",
+      "title": "Guillermo Rauch",
+      "suggestedTitle": "",
+      "suggestedSummary": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK\n\nCool! Will keep getting faster :) https://t.co/dsayFoW73d\n\nThe 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+      "tweets": [
+        {
+          "url": "https://x.com/rauchg/status/2129406860239520128",
+          "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+          "likes": 167,
+          "retweets": 5
+        },
+        {
+          "url": "https://x.com/rauchg/status/2129391942257746216",
+          "text": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
+          "likes": 85,
+          "retweets": 1
+        },
+        {
+          "url": "https://x.com/rauchg/status/2129347953827668189",
+          "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+          "likes": 830,
+          "retweets": 15
+        }
+      ],
+      "publishedAt": "2026-12-06T02:45:32.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "petergyang-2026-12-06",
+      "source": "X",
+      "authorName": "Peter Yang",
+      "authorHandle": "petergyang",
+      "authorBio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "title": "Peter Yang",
+      "suggestedTitle": "",
+      "suggestedSummary": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR\n\nPlease donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ\n\nHope his attackers rot in jail https://t.co/1anBTHMX4y",
+      "tweets": [
+        {
+          "url": "https://x.com/petergyang/status/2129282978430001171",
+          "text": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
+          "likes": 61,
+          "retweets": 2
+        },
+        {
+          "url": "https://x.com/petergyang/status/2129229507030831527",
+          "text": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
+          "likes": 8,
+          "retweets": 1
+        },
+        {
+          "url": "https://x.com/petergyang/status/2129102952338260449",
+          "text": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
+          "likes": 549,
+          "retweets": 7
+        }
+      ],
+      "publishedAt": "2026-12-05T18:33:16.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "nikunj-2026-12-06",
+      "source": "X",
+      "authorName": "Nikunj Kothari",
+      "authorHandle": "nikunj",
+      "authorBio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "title": "Nikunj Kothari",
+      "suggestedTitle": "",
+      "suggestedSummary": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO\n\nIf you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+      "tweets": [
+        {
+          "url": "https://x.com/nikunj/status/2129344905403412983",
+          "text": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
+          "likes": 7,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/nikunj/status/2129290781945213287",
+          "text": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+          "likes": 63,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-05T22:39:21.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "mattturck-2026-12-06",
+      "source": "X",
+      "authorName": "Matt Turck",
+      "authorHandle": "mattturck",
+      "authorBio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "title": "Matt Turck",
+      "suggestedTitle": "",
+      "suggestedSummary": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB\n\nTurns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+      "tweets": [
+        {
+          "url": "https://x.com/mattturck/status/2129334177736904812",
+          "text": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+          "likes": 4,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/mattturck/status/2129257899452948713",
+          "text": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+          "likes": 76,
+          "retweets": 4
+        }
+      ],
+      "publishedAt": "2026-12-05T21:56:43.000Z",
+      "category": "builderInsights"
+    }
+  ],
+  "podcastHighlights": [
+    {
+      "id": "httpswwwyout-2026-12-06",
+      "source": "AI & I by Every",
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "suggestedTitle": "",
+      "suggestedSummary": "",
+      "publishedAt": "2026-12-04T18:53:36.000Z",
+      "category": "podcastHighlights"
+    }
+  ],
+  "blogUpdates": [],
+  "metadata": {
+    "totalBuilders": 11,
+    "totalTweets": 22,
+    "totalPodcasts": 1,
+    "totalBlogs": 0,
+    "generatedAt": "2026-12-06T21:33:54.083Z",
+    "estimatedReadTime": "6 分"
+  }
+}
