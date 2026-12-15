@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-15",
+  "lang": "ja",
+  "summary": "",
+  "builderInsights": [
+    {
+      "id": "thsottiaux-2026-12-15",
+      "source": "X",
+      "authorName": "Thibault Sottiaux",
+      "authorHandle": "thsottiaux",
+      "authorBio": "Codex & ChatGPT @OpenAI",
+      "title": "Thibault Sottiaux",
+      "suggestedTitle": "",
+      "suggestedSummary": "48 days later\n\nNarrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T\n\nAvailable on all Pro &amp; Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.\n\nhttps://t.co/zixovW0m1S",
+      "tweets": [
+        {
+          "url": "https://x.com/thsottiaux/status/2132579380165849579",
+          "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T",
+          "likes": 5815,
+          "retweets": 104
+        },
+        {
+          "url": "https://x.com/thsottiaux/status/2132558049995010532",
+          "text": "Available on all Pro &amp; Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+          "likes": 2081,
+          "retweets": 38
+        },
+        {
+          "url": "https://x.com/thsottiaux/status/2132557741764010469",
+          "text": "https://t.co/zixovW0m1S",
+          "likes": 1505,
+          "retweets": 85
+        }
+      ],
+      "publishedAt": "2026-12-14T20:52:00.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "joshwoodward-2026-12-15",
+      "source": "X",
+      "authorName": "Josh Woodward",
+      "authorHandle": "joshwoodward",
+      "authorBio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "title": "Josh Woodward",
+      "suggestedTitle": "",
+      "suggestedSummary": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!",
+      "tweets": [
+        {
+          "url": "https://x.com/joshwoodward/status/2132521071551402326",
+          "text": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!",
+          "likes": 4321,
+          "retweets": 379
+        }
+      ],
+      "publishedAt": "2026-12-14T17:00:18.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "steipete-2026-12-15",
+      "source": "X",
+      "authorName": "Peter Steinberger",
+      "authorHandle": "steipete",
+      "authorBio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "title": "Peter Steinberger",
+      "suggestedTitle": "",
+      "suggestedSummary": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "tweets": [
+        {
+          "url": "https://x.com/steipete/status/2132570587646365909",
+          "text": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+          "likes": 2407,
+          "retweets": 87
+        }
+      ],
+      "publishedAt": "2026-12-14T20:17:03.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "rauchg-2026-12-15",
+      "source": "X",
+      "authorName": "Guillermo Rauch",
+      "authorHandle": "rauchg",
+      "authorBio": "@vercel CEO",
+      "title": "Guillermo Rauch",
+      "suggestedTitle": "",
+      "suggestedSummary": "✅ ver · cél\n❌ vér · cel https://t.co/7zVqOQ0UhM\n\nThe best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions. https://t.co/JoCRFSY7Q9",
+      "tweets": [
+        {
+          "url": "https://x.com/rauchg/status/2132663978543534086",
+          "text": "✅ ver · cél\n❌ vér · cel https://t.co/7zVqOQ0UhM",
+          "likes": 432,
+          "retweets": 6
+        },
+        {
+          "url": "https://x.com/rauchg/status/2132615010811851148",
+          "text": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions. https://t.co/JoCRFSY7Q9",
+          "likes": 1520,
+          "retweets": 132
+        }
+      ],
+      "publishedAt": "2026-12-15T02:28:10.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "GoogleLabs-2026-12-15",
+      "source": "X",
+      "authorName": "Google Labs",
+      "authorHandle": "GoogleLabs",
+      "authorBio": "Google’s home for our latest AI tools and experiments.",
+      "title": "Google Labs",
+      "suggestedTitle": "",
+      "suggestedSummary": "One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally integrate into their existing workflows.\n\nHere's behind the scenes with @ustwo building their game Hoard. To play or remix Hoard head to our showcase at  https://t.co/Xqf9q3DZxM",
+      "tweets": [
+        {
+          "url": "https://x.com/GoogleLabs/status/2132556447838007673",
+          "text": "One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally integrate into their existing workflows.\n\nHere's behind the scenes with @ustwo building their game Hoard. To play or remix Hoard head to our showcase at  https://t.co/Xqf9q3DZxM",
+          "likes": 200,
+          "retweets": 20
+        }
+      ],
+      "publishedAt": "2026-12-14T19:20:52.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "levie-2026-12-15",
+      "source": "X",
+      "authorName": "Aaron Levie",
+      "authorHandle": "levie",
+      "authorBio": "ceo @box - your business lives in content. unleash it with AI",
+      "title": "Aaron Levie",
+      "suggestedTitle": "",
+      "suggestedSummary": "This post captures a big chunk of what moats will look like in the future. \n\nYou have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. \n\nAll of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past.\n\nIf that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on. \n\nFor now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone.",
+      "tweets": [
+        {
+          "url": "https://x.com/levie/status/2132709049334734938",
+          "text": "This post captures a big chunk of what moats will look like in the future. \n\nYou have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. \n\nAll of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past.\n\nIf that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on. \n\nFor now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone.",
+          "likes": 123,
+          "retweets": 15
+        }
+      ],
+      "publishedAt": "2026-12-15T05:27:15.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "swyx-2026-12-15",
+      "source": "X",
+      "authorName": "Swyx",
+      "authorHandle": "swyx",
+      "authorBio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "title": "Swyx",
+      "suggestedTitle": "",
+      "suggestedSummary": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N\n\n@pangram https://t.co/ZaaWNNZSXx\n\n@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. different strengths https://t.co/yeMBVGOaQr",
+      "tweets": [
+        {
+          "url": "https://x.com/swyx/status/2132643502832169199",
+          "text": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N",
+          "likes": 140,
+          "retweets": 2
+        },
+        {
+          "url": "https://x.com/swyx/status/2132584322570076506",
+          "text": "@pangram https://t.co/ZaaWNNZSXx",
+          "likes": 2,
+          "retweets": 1
+        },
+        {
+          "url": "https://x.com/swyx/status/2132549247279218938",
+          "text": "@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. different strengths https://t.co/yeMBVGOaQr",
+          "likes": 5,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-15T01:06:48.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "alexalbert-2026-12-15",
+      "source": "X",
+      "authorName": "Alex Albert",
+      "authorHandle": "alexalbert__",
+      "authorBio": "Research @AnthropicAI",
+      "title": "Alex Albert",
+      "suggestedTitle": "",
+      "suggestedSummary": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing https://t.co/9F1J692Ohj",
+      "tweets": [
+        {
+          "url": "https://x.com/alexalbert__/status/2132636504531046574",
+          "text": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing https://t.co/9F1J692Ohj",
+          "likes": 84,
+          "retweets": 4
+        }
+      ],
+      "publishedAt": "2026-12-15T00:38:59.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "mattturck-2026-12-15",
+      "source": "X",
+      "authorName": "Matt Turck",
+      "authorHandle": "mattturck",
+      "authorBio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "title": "Matt Turck",
+      "suggestedTitle": "",
+      "suggestedSummary": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $)\n\nIt was a lot more fun when capital could just abuse unknowing labor &lt;sigh&gt;\n\nTruly a thing of beauty when a business keeps accelerating and compounding at scale.  Congrats @ceo_clickhouse and team. https://t.co/4z98KiXvYj",
+      "tweets": [
+        {
+          "url": "https://x.com/mattturck/status/2132569245603045706",
+          "text": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $)\n\nIt was a lot more fun when capital could just abuse unknowing labor &lt;sigh&gt;",
+          "likes": 37,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/mattturck/status/2132486500084494343",
+          "text": "Truly a thing of beauty when a business keeps accelerating and compounding at scale.  Congrats @ceo_clickhouse and team. https://t.co/4z98KiXvYj",
+          "likes": 51,
+          "retweets": 4
+        }
+      ],
+      "publishedAt": "2026-12-14T20:11:44.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "thenanyu-2026-12-15",
+      "source": "X",
+      "authorName": "Nan Yu",
+      "authorHandle": "thenanyu",
+      "authorBio": "codex @openai. prev @linear",
+      "title": "Nan Yu",
+      "suggestedTitle": "",
+      "suggestedSummary": "https://t.co/L3Lzj48oBq https://t.co/x46LcF8WWy",
+      "tweets": [
+        {
+          "url": "https://x.com/thenanyu/status/2132573016278401359",
+          "text": "https://t.co/L3Lzj48oBq https://t.co/x46LcF8WWy",
+          "likes": 31,
+          "retweets": 1
+        }
+      ],
+      "publishedAt": "2026-12-14T20:26:43.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "garrytan-2026-12-15",
+      "source": "X",
+      "authorName": "Garry Tan",
+      "authorHandle": "garrytan",
+      "authorBio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "title": "Garry Tan",
+      "suggestedTitle": "",
+      "suggestedSummary": "Register for free here\n\nhttps://t.co/ZKxcG8J9br\n\nJacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later.\n\nWhat does justice look like for his family? And how do we make sure Asian Americans are protected?\n\nTonight at 7 PM Pacific, join Dion Lim, the Liang family's attorney Jennifer Wu, Santa Clara County prosecutor Paul Jhin and Bay Area survivors of violence at the Commonwealth Club in San Francisco.\n\nFree to attend in person or online.",
+      "tweets": [
+        {
+          "url": "https://x.com/garrytan/status/2132569192792748211",
+          "text": "Register for free here\n\nhttps://t.co/ZKxcG8J9br",
+          "likes": 25,
+          "retweets": 2
+        },
+        {
+          "url": "https://x.com/garrytan/status/2132569109779124531",
+          "text": "Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later.\n\nWhat does justice look like for his family? And how do we make sure Asian Americans are protected?\n\nTonight at 7 PM Pacific, join Dion Lim, the Liang family's attorney Jennifer Wu, Santa Clara County prosecutor Paul Jhin and Bay Area survivors of violence at the Commonwealth Club in San Francisco.\n\nFree to attend in person or online.",
+          "likes": 1149,
+          "retweets": 138
+        }
+      ],
+      "publishedAt": "2026-12-14T20:11:31.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "nikunj-2026-12-15",
+      "source": "X",
+      "authorName": "Nikunj Kothari",
+      "authorHandle": "nikunj",
+      "authorBio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "title": "Nikunj Kothari",
+      "suggestedTitle": "",
+      "suggestedSummary": "The magic box has finally arrived.. \n\nAnd its no surprise its @AriX and the Sky team that have delivered it. \n\nCan’t wait to try this out! \n\nFull post from Oct 24: https://t.co/DOiGK70JWQ https://t.co/LRa1Kfkwt6 https://t.co/AeHS90Le87",
+      "tweets": [
+        {
+          "url": "https://x.com/nikunj/status/2132622765471719935",
+          "text": "The magic box has finally arrived.. \n\nAnd its no surprise its @AriX and the Sky team that have delivered it. \n\nCan’t wait to try this out! \n\nFull post from Oct 24: https://t.co/DOiGK70JWQ https://t.co/LRa1Kfkwt6 https://t.co/AeHS90Le87",
+          "likes": 16,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-14T23:44:24.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "zarazhangrui-2026-12-15",
+      "source": "X",
+      "authorName": "Zara Zhang",
+      "authorHandle": "zarazhangrui",
+      "authorBio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "title": "Zara Zhang",
+      "suggestedTitle": "",
+      "suggestedSummary": "Watch on YouTube: https://t.co/Tzc6TiPE6S\n\nStep-by-step tutorial on how I made this: https://t.co/7mncnXmnJt\n\nhttps://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU",
+      "tweets": [
+        {
+          "url": "https://x.com/zarazhangrui/status/2132711133861847322",
+          "text": "Watch on YouTube: https://t.co/Tzc6TiPE6S",
+          "likes": 9,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/zarazhangrui/status/2132711008917688417",
+          "text": "Step-by-step tutorial on how I made this: https://t.co/7mncnXmnJt",
+          "likes": 14,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/zarazhangrui/status/2132707199801819352",
+          "text": "https://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU",
+          "likes": 76,
+          "retweets": 2
+        }
+      ],
+      "publishedAt": "2026-12-15T05:35:32.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "petergyang-2026-12-15",
+      "source": "X",
+      "authorName": "Peter Yang",
+      "authorHandle": "petergyang",
+      "authorBio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "title": "Peter Yang",
+      "suggestedTitle": "",
+      "suggestedSummary": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. \n\nIt's good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode.\n\nOk so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have https://t.co/e09RCsbprJ\n\nYou have to give credit to @FarzaTV and @heyclicky for pioneering this 6 months ago https://t.co/jZHNJTwzvL",
+      "tweets": [
+        {
+          "url": "https://x.com/petergyang/status/2132709803478905193",
+          "text": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. \n\nIt's good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode.",
+          "likes": 5,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/petergyang/status/2132699950538805428",
+          "text": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have https://t.co/e09RCsbprJ",
+          "likes": 19,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/petergyang/status/2132694300727406712",
+          "text": "You have to give credit to @FarzaTV and @heyclicky for pioneering this 6 months ago https://t.co/jZHNJTwzvL",
+          "likes": 8,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-15T05:30:15.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "danshipper-2026-12-15",
+      "source": "X",
+      "authorName": "Dan Shipper",
+      "authorHandle": "danshipper",
+      "authorBio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "title": "Dan Shipper",
+      "suggestedTitle": "",
+      "suggestedSummary": "read our full take on @every: https://t.co/xjbqR3dBHL\n\nmy vibe check of Skydive from OpenAI: https://t.co/Uq4E1YwkNx\n\nop eds by famous people have always been largely ghost written \n\nnow it’s just cheaper https://t.co/Fm3bQuKeL7",
+      "tweets": [
+        {
+          "url": "https://x.com/danshipper/status/2132646244057034927",
+          "text": "read our full take on @every: https://t.co/xjbqR3dBHL",
+          "likes": 3,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/danshipper/status/2132636143149887702",
+          "text": "my vibe check of Skydive from OpenAI: https://t.co/Uq4E1YwkNx",
+          "likes": 627,
+          "retweets": 31
+        },
+        {
+          "url": "https://x.com/danshipper/status/2132616806405726342",
+          "text": "op eds by famous people have always been largely ghost written \n\nnow it’s just cheaper https://t.co/Fm3bQuKeL7",
+          "likes": 16,
+          "retweets": 1
+        }
+      ],
+      "publishedAt": "2026-12-15T01:17:41.000Z",
+      "category": "builderInsights"
+    }
+  ],
+  "podcastHighlights": [
+    {
+      "id": "httpswwwyout-2026-12-15",
+      "source": "Unsupervised Learning",
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "suggestedTitle": "",
+      "suggestedSummary": "",
+      "publishedAt": "2026-12-14T13:55:09.000Z",
+      "category": "podcastHighlights"
+    }
+  ],
+  "blogUpdates": [],
+  "metadata": {
+    "totalBuilders": 18,
+    "totalTweets": 36,
+    "totalPodcasts": 1,
+    "totalBlogs": 0,
+    "generatedAt": "2026-12-15T11:02:57.922Z",
+    "estimatedReadTime": "8 分"
+  }
+}

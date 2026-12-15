@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:32:30.036Z",
+  "generatedAt": "2026-12-15T06:35:40.457Z",
   "lookbackHours": 24,
   "x": [
     {
@@ -9,35 +9,54 @@
       "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
       "tweets": [
         {
-          "id": "2131621015105294557",
-          "text": "@pangram few more takes, mostly slop\n\n- https://t.co/idzmetKLfO\n- https://t.co/gr5TYflTbp\n- https://t.co/Ce8d1Iz8Lk\n\nslop has always existed, the game is finding the signal",
-          "createdAt": "2026-12-12T05:23:48.000Z",
-          "url": "https://x.com/swyx/status/2131621015105294557",
+          "id": "2132643502832169199",
+          "text": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N",
+          "createdAt": "2026-12-15T01:06:48.000Z",
+          "url": "https://x.com/swyx/status/2132643502832169199",
+          "likes": 140,
+          "retweets": 2,
+          "replies": 63,
+          "isQuote": true,
+          "quotedTweetId": "2132580140375040288"
+        },
+        {
+          "id": "2132584322570076506",
+          "text": "@pangram https://t.co/ZaaWNNZSXx",
+          "createdAt": "2026-12-14T21:11:38.000Z",
+          "url": "https://x.com/swyx/status/2132584322570076506",
           "likes": 2,
-          "retweets": 0,
-          "replies": 2,
-          "isQuote": true,
-          "quotedTweetId": "2131396044621816061"
-        },
-        {
-          "id": "2131536328760393744",
-          "text": "review drive https://t.co/a3BibEE9iL",
-          "createdAt": "2026-12-11T23:47:17.000Z",
-          "url": "https://x.com/swyx/status/2131536328760393744",
-          "likes": 1,
-          "retweets": 0,
+          "retweets": 1,
           "replies": 1,
           "isQuote": true,
-          "quotedTweetId": "2131519170579980312"
+          "quotedTweetId": "2132277375010533646"
         },
         {
-          "id": "2131522834652692482",
-          "text": "our ai tracker is here https://t.co/HTU80myqR0",
-          "createdAt": "2026-12-11T22:53:40.000Z",
-          "url": "https://x.com/swyx/status/2131522834652692482",
-          "likes": 3,
+          "id": "2132549247279218938",
+          "text": "@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. different strengths https://t.co/yeMBVGOaQr",
+          "createdAt": "2026-12-14T18:52:16.000Z",
+          "url": "https://x.com/swyx/status/2132549247279218938",
+          "likes": 5,
           "retweets": 0,
-          "replies": 1,
+          "replies": 0,
+          "isQuote": true,
+          "quotedTweetId": "2131718074302640347"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "tweets": [
+        {
+          "id": "2132521071551402326",
+          "text": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!",
+          "createdAt": "2026-12-14T17:00:18.000Z",
+          "url": "https://x.com/joshwoodward/status/2132521071551402326",
+          "likes": 4321,
+          "retweets": 379,
+          "replies": 504,
           "isQuote": false,
           "quotedTweetId": null
         }
@@ -50,35 +69,35 @@
       "bio": "Codex & ChatGPT @OpenAI",
       "tweets": [
         {
-          "id": "2131634402371518654",
-          "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
-          "createdAt": "2026-12-12T06:17:00.000Z",
-          "url": "https://x.com/thsottiaux/status/2131634402371518654",
-          "likes": 1423,
-          "retweets": 90,
-          "replies": 209,
+          "id": "2132579380165849579",
+          "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T",
+          "createdAt": "2026-12-14T20:52:00.000Z",
+          "url": "https://x.com/thsottiaux/status/2132579380165849579",
+          "likes": 5815,
+          "retweets": 104,
+          "replies": 931,
+          "isQuote": true,
+          "quotedTweetId": "2106610099720720811"
+        },
+        {
+          "id": "2132558049995010532",
+          "text": "Available on all Pro &amp; Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+          "createdAt": "2026-12-14T19:27:14.000Z",
+          "url": "https://x.com/thsottiaux/status/2132558049995010532",
+          "likes": 2081,
+          "retweets": 38,
+          "replies": 316,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2131602423676641488",
-          "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
-          "createdAt": "2026-12-12T04:09:55.000Z",
-          "url": "https://x.com/thsottiaux/status/2131602423676641488",
-          "likes": 6182,
-          "retweets": 286,
-          "replies": 1024,
-          "isQuote": true,
-          "quotedTweetId": "2131494304573215049"
-        },
-        {
-          "id": "2131494304573215049",
-          "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
-          "createdAt": "2026-12-11T21:00:18.000Z",
-          "url": "https://x.com/thsottiaux/status/2131494304573215049",
-          "likes": 16953,
-          "retweets": 931,
-          "replies": 1858,
+          "id": "2132557741764010469",
+          "text": "https://t.co/zixovW0m1S",
+          "createdAt": "2026-12-14T19:26:01.000Z",
+          "url": "https://x.com/thsottiaux/status/2132557741764010469",
+          "likes": 1505,
+          "retweets": 85,
+          "replies": 219,
           "isQuote": false,
           "quotedTweetId": null
         }
@@ -91,37 +110,37 @@
       "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
       "tweets": [
         {
-          "id": "2131582821026369825",
-          "text": "Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. \n\nI pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts.\n\nHere's a side by side collage. It's decent but I was expecting better.\n\nAny tips? Am I doing something wrong?",
-          "createdAt": "2026-12-12T02:52:02.000Z",
-          "url": "https://x.com/petergyang/status/2131582821026369825",
-          "likes": 171,
-          "retweets": 2,
-          "replies": 76,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2131576138317336586",
-          "text": "I finally made $2M with my virtual gf Lucia and am ready to finish GTA6 tonight. No spoilers please.\n\nAlso, I don't care how good AI is it's not going to be as good as 5,000+ people spending 10+ years working on every corner of this masterpiece.",
-          "createdAt": "2026-12-12T02:25:28.000Z",
-          "url": "https://x.com/petergyang/status/2131576138317336586",
-          "likes": 84,
+          "id": "2132709803478905193",
+          "text": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. \n\nIt's good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode.",
+          "createdAt": "2026-12-15T05:30:15.000Z",
+          "url": "https://x.com/petergyang/status/2132709803478905193",
+          "likes": 5,
           "retweets": 0,
-          "replies": 12,
+          "replies": 1,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2131563954426290339",
-          "text": "The weird thing is 99% of these generations don't turn into any real playable games or things that last.\n\nIf \"OMGZZZ I made GTA 7\" was real then why don't people actually continue to invest in making the game good? Publish it in the App Store or Steam and make it fun?\n\nOr is that too much effort beyond a 20s twitter tech demo?",
-          "createdAt": "2026-12-12T01:37:03.000Z",
-          "url": "https://x.com/petergyang/status/2131563954426290339",
-          "likes": 133,
-          "retweets": 3,
-          "replies": 52,
+          "id": "2132699950538805428",
+          "text": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have https://t.co/e09RCsbprJ",
+          "createdAt": "2026-12-15T04:51:06.000Z",
+          "url": "https://x.com/petergyang/status/2132699950538805428",
+          "likes": 19,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2132694300727406712",
+          "text": "You have to give credit to @FarzaTV and @heyclicky for pioneering this 6 months ago https://t.co/jZHNJTwzvL",
+          "createdAt": "2026-12-15T04:28:39.000Z",
+          "url": "https://x.com/petergyang/status/2132694300727406712",
+          "likes": 8,
+          "retweets": 0,
+          "replies": 2,
           "isQuote": true,
-          "quotedTweetId": "2131497622548730023"
+          "quotedTweetId": "2055774393243230387"
         }
       ]
     },
@@ -132,86 +151,15 @@
       "bio": "codex @openai. prev @linear",
       "tweets": [
         {
-          "id": "2131499527731589212",
-          "text": "At this point, the model is good enough where the most effective way to distribute single-player software is to send someone a pretty complete specification and just have their codex build it on their machine for them.\n\nIf they don't like exactly how it works out of the box, just prompt a couple of times and customize to their needs.\n\nThis is the real malleable software, not a bucket of parts that you stick together and it never fits quite right.",
-          "createdAt": "2026-12-11T21:21:03.000Z",
-          "url": "https://x.com/thenanyu/status/2131499527731589212",
-          "likes": 91,
+          "id": "2132573016278401359",
+          "text": "https://t.co/L3Lzj48oBq https://t.co/x46LcF8WWy",
+          "createdAt": "2026-12-14T20:26:43.000Z",
+          "url": "https://x.com/thenanyu/status/2132573016278401359",
+          "likes": 31,
           "retweets": 1,
-          "replies": 15,
+          "replies": 1,
           "isQuote": true,
-          "quotedTweetId": "2131467777986945381"
-        },
-        {
-          "id": "2131495587371712803",
-          "text": "old gf and new gf are friends https://t.co/1Skr2Yf0FU",
-          "createdAt": "2026-12-11T21:05:23.000Z",
-          "url": "https://x.com/thenanyu/status/2131495587371712803",
-          "likes": 114,
-          "retweets": 0,
-          "replies": 4,
-          "isQuote": true,
-          "quotedTweetId": "2131495109216842142"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Madhu Guru",
-      "handle": "realmadhuguru",
-      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
-      "tweets": [
-        {
-          "id": "2131527015643902347",
-          "text": "How to write docs in 2026:\n\nBased:\nDump your thoughts into AI.\nKick off multiple parallel agents.\nGive increasingly nitpicky feedback.\n3 days and 50 versions later, give up and write the doc yourself.\nTell everyone a fleet of agents did the heavy lifting.\n\nCringe:\nOpen an empty doc.\nStare at it.\nWrite every word yourself.\nFeel stuck.\nFight through it.\nFinish in a day.\nGet called a boomer.",
-          "createdAt": "2026-12-11T23:10:17.000Z",
-          "url": "https://x.com/realmadhuguru/status/2131527015643902347",
-          "likes": 121,
-          "retweets": 5,
-          "replies": 13,
-          "isQuote": false,
-          "quotedTweetId": null
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Thariq",
-      "handle": "trq212",
-      "bio": "at your service @openai, formerly Claude Code @anthropicai",
-      "tweets": [
-        {
-          "id": "2131588023511032238",
-          "text": "you have to start somewhere https://t.co/YCq4EknZi1",
-          "createdAt": "2026-12-12T03:12:42.000Z",
-          "url": "https://x.com/trq212/status/2131588023511032238",
-          "likes": 662,
-          "retweets": 14,
-          "replies": 34,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2131522629748375631",
-          "text": "I think millennials and zoomers see nonprofits and NGOs as forms of grifting which is why measuring utility of them is so important, but that is imo more of a measure of decline of these instiutions.\n\nGood non-profits are possible and important!",
-          "createdAt": "2026-12-11T22:52:51.000Z",
-          "url": "https://x.com/trq212/status/2131522629748375631",
-          "likes": 35,
-          "retweets": 0,
-          "replies": 8,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2131522628024488300",
-          "text": "This definitely exists in SF but it's centered towards very specific communities and I would love to see more diversity of people serving more diverse causes and communities.\n\nIf you have friends you think would be excellent at this, you should encourage them and back them.",
-          "createdAt": "2026-12-11T22:52:50.000Z",
-          "url": "https://x.com/trq212/status/2131522628024488300",
-          "likes": 39,
-          "retweets": 0,
-          "replies": 3,
-          "isQuote": false,
-          "quotedTweetId": null
+          "quotedTweetId": "2132554227461550261"
         }
       ]
     },
@@ -222,45 +170,15 @@
       "bio": "Google’s home for our latest AI tools and experiments.",
       "tweets": [
         {
-          "id": "2131529602875174973",
-          "text": "Did you know that anyone can experience Project Genie live? No subscription or invite required!\n\nJust sign in, drop into a live session, and help steer events in real time alongside others. Ready to host your own? Google AI Ultra subscribers can pick from the livestream apps and go live today.\n\nTry it today: https://t.co/c8aHYNFaFI",
-          "createdAt": "2026-12-11T23:20:33.000Z",
-          "url": "https://x.com/GoogleLabs/status/2131529602875174973",
-          "likes": 165,
-          "retweets": 14,
-          "replies": 9,
+          "id": "2132556447838007673",
+          "text": "One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally integrate into their existing workflows.\n\nHere's behind the scenes with @ustwo building their game Hoard. To play or remix Hoard head to our showcase at  https://t.co/Xqf9q3DZxM",
+          "createdAt": "2026-12-14T19:20:52.000Z",
+          "url": "https://x.com/GoogleLabs/status/2132556447838007673",
+          "likes": 200,
+          "retweets": 20,
+          "replies": 8,
           "isQuote": false,
           "quotedTweetId": null
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Amjad Masad",
-      "handle": "amasad",
-      "bio": "ceo @replit. civilizationist",
-      "tweets": [
-        {
-          "id": "2131551171441827898",
-          "text": "We’re always working to find our customers the best token at the cheapest price. https://t.co/0rYYBHLyeq",
-          "createdAt": "2026-12-12T00:46:16.000Z",
-          "url": "https://x.com/amasad/status/2131551171441827898",
-          "likes": 61,
-          "retweets": 2,
-          "replies": 19,
-          "isQuote": true,
-          "quotedTweetId": "2131540089201181101"
-        },
-        {
-          "id": "2131534965041205721",
-          "text": "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through! https://t.co/g9HCBcEMLM",
-          "createdAt": "2026-12-11T23:41:52.000Z",
-          "url": "https://x.com/amasad/status/2131534965041205721",
-          "likes": 279,
-          "retweets": 8,
-          "replies": 40,
-          "isQuote": true,
-          "quotedTweetId": "2131519143082144073"
         }
       ]
     },
@@ -271,26 +189,26 @@
       "bio": "@vercel CEO",
       "tweets": [
         {
-          "id": "2131560563985756662",
-          "text": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia &amp; Dalian University.\n\nhttps://t.co/FhpF4YRGre\n\nAbsolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6",
-          "createdAt": "2026-12-12T01:23:35.000Z",
-          "url": "https://x.com/rauchg/status/2131560563985756662",
-          "likes": 376,
-          "retweets": 20,
-          "replies": 42,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2132663978543534086",
+          "text": "✅ ver · cél\n❌ vér · cel https://t.co/7zVqOQ0UhM",
+          "createdAt": "2026-12-15T02:28:10.000Z",
+          "url": "https://x.com/rauchg/status/2132663978543534086",
+          "likes": 432,
+          "retweets": 6,
+          "replies": 47,
+          "isQuote": true,
+          "quotedTweetId": "2132616627472732374"
         },
         {
-          "id": "2131440812827525386",
-          "text": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
-          "createdAt": "2026-12-11T17:27:44.000Z",
-          "url": "https://x.com/rauchg/status/2131440812827525386",
-          "likes": 426,
-          "retweets": 10,
-          "replies": 95,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2132615010811851148",
+          "text": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions. https://t.co/JoCRFSY7Q9",
+          "createdAt": "2026-12-14T23:13:35.000Z",
+          "url": "https://x.com/rauchg/status/2132615010811851148",
+          "likes": 1520,
+          "retweets": 132,
+          "replies": 136,
+          "isQuote": true,
+          "quotedTweetId": "2132582066567123369"
         }
       ]
     },
@@ -301,26 +219,15 @@
       "bio": "Research @AnthropicAI",
       "tweets": [
         {
-          "id": "2131429732638142839",
-          "text": "listen to the first episodes wherever you get your pods\nhttps://t.co/KnPOTjCFY0",
-          "createdAt": "2026-12-11T16:43:42.000Z",
-          "url": "https://x.com/alexalbert__/status/2131429732638142839",
-          "likes": 15,
-          "retweets": 2,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2131429731061146017",
-          "text": "They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show https://t.co/pRjxzU1yJ6",
-          "createdAt": "2026-12-11T16:43:42.000Z",
-          "url": "https://x.com/alexalbert__/status/2131429731061146017",
-          "likes": 440,
-          "retweets": 26,
-          "replies": 159,
+          "id": "2132636504531046574",
+          "text": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing https://t.co/9F1J692Ohj",
+          "createdAt": "2026-12-15T00:38:59.000Z",
+          "url": "https://x.com/alexalbert__/status/2132636504531046574",
+          "likes": 84,
+          "retweets": 4,
+          "replies": 24,
           "isQuote": true,
-          "quotedTweetId": "2131398848014888976"
+          "quotedTweetId": "2132452126152368339"
         }
       ]
     },
@@ -331,26 +238,15 @@
       "bio": "ceo @box - your business lives in content. unleash it with AI",
       "tweets": [
         {
-          "id": "2131605029044044078",
-          "text": "As each quarter goes by, you find yourself removing more and more things that you built up to make agents even barely effective, and simultaneously expanding the surrounding systems that agents can safely work with to do far more than before.\n\nTo do even the most basic tasks before, you had to bubble wrap the AI models a ton, and give highly precise workflows and rules for them to follow. Now all of that is in the way of having agents do their best work as models are substantially better at staying on track, thinking of better ways to handle a task than you could have described.\n\nThe work now of agent product management is spent heavily on figuring out how to safely support a growing set of skills that the agent can handle, enabling sandboxes, broader tool use, and then hill climbing on tasks with evals. It’s no longer about constraining the AI to a specific task so it can be successful, but instead safely enabling the AI to do much bigger work.\n\nWe’re not there yet, but the final end state may be just letting the model handle almost everything, and the work largely is about defining the domain, UX, and working on security, compute, data access, tools, and so on.",
-          "createdAt": "2026-12-12T04:20:16.000Z",
-          "url": "https://x.com/levie/status/2131605029044044078",
-          "likes": 93,
-          "retweets": 5,
-          "replies": 37,
+          "id": "2132709049334734938",
+          "text": "This post captures a big chunk of what moats will look like in the future. \n\nYou have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. \n\nAll of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past.\n\nIf that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on. \n\nFor now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone.",
+          "createdAt": "2026-12-15T05:27:15.000Z",
+          "url": "https://x.com/levie/status/2132709049334734938",
+          "likes": 123,
+          "retweets": 15,
+          "replies": 22,
           "isQuote": true,
-          "quotedTweetId": "2131431915831881941"
-        },
-        {
-          "id": "2131487204321202420",
-          "text": "GPT-6.3 Astra is another insane jump in model progress across a variety of domains. \n\nThe biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major step up in acceleration. \n\nWe tend to think of progress in code as just being related to software engineering tasks. But in reality, coding bleeds directly into a number of other domains like design, cyber, manufacturing, life sciences, architecture, and tons of other fields.\n\nAs agents can use computers, leverage any tool, or write code to solve any problem, they can bring automation to a wider variety of tasks.",
-          "createdAt": "2026-12-11T20:32:05.000Z",
-          "url": "https://x.com/levie/status/2131487204321202420",
-          "likes": 262,
-          "retweets": 19,
-          "replies": 55,
-          "isQuote": true,
-          "quotedTweetId": "2131466959531442389"
+          "quotedTweetId": "2132524410724888942"
         }
       ]
     },
@@ -361,35 +257,24 @@
       "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
       "tweets": [
         {
-          "id": "2131598959835853265",
-          "text": "Capy Captains changed the way I even understand how my software factory can work\n\nIt is almost certainly SOTA for what it can do for your agentic coding https://t.co/a9NpWXuh6R",
-          "createdAt": "2026-12-12T03:56:09.000Z",
-          "url": "https://x.com/garrytan/status/2131598959835853265",
-          "likes": 94,
-          "retweets": 8,
-          "replies": 12,
-          "isQuote": true,
-          "quotedTweetId": "2131523494227890394"
+          "id": "2132569192792748211",
+          "text": "Register for free here\n\nhttps://t.co/ZKxcG8J9br",
+          "createdAt": "2026-12-14T20:11:31.000Z",
+          "url": "https://x.com/garrytan/status/2132569192792748211",
+          "likes": 25,
+          "retweets": 2,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
         },
         {
-          "id": "2131531718616400305",
-          "text": "Protect general purpose technologies against monopoly capture, and every American wins https://t.co/nCHrrqUJmg https://t.co/6bt3y5LF3V",
-          "createdAt": "2026-12-11T23:28:58.000Z",
-          "url": "https://x.com/garrytan/status/2131531718616400305",
-          "likes": 298,
-          "retweets": 34,
-          "replies": 9,
-          "isQuote": true,
-          "quotedTweetId": "2131478789310083093"
-        },
-        {
-          "id": "2131531131057213619",
-          "text": "ghardwarestack is coming :-)",
-          "createdAt": "2026-12-11T23:26:38.000Z",
-          "url": "https://x.com/garrytan/status/2131531131057213619",
-          "likes": 10,
-          "retweets": 0,
-          "replies": 0,
+          "id": "2132569109779124531",
+          "text": "Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later.\n\nWhat does justice look like for his family? And how do we make sure Asian Americans are protected?\n\nTonight at 7 PM Pacific, join Dion Lim, the Liang family's attorney Jennifer Wu, Santa Clara County prosecutor Paul Jhin and Bay Area survivors of violence at the Commonwealth Club in San Francisco.\n\nFree to attend in person or online.",
+          "createdAt": "2026-12-14T20:11:11.000Z",
+          "url": "https://x.com/garrytan/status/2132569109779124531",
+          "likes": 1149,
+          "retweets": 138,
+          "replies": 40,
           "isQuote": false,
           "quotedTweetId": null
         }
@@ -402,15 +287,26 @@
       "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
       "tweets": [
         {
-          "id": "2131484834409111726",
-          "text": "New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU",
-          "createdAt": "2026-12-11T20:22:40.000Z",
-          "url": "https://x.com/mattturck/status/2131484834409111726",
-          "likes": 1195,
-          "retweets": 34,
-          "replies": 13,
+          "id": "2132569245603045706",
+          "text": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $)\n\nIt was a lot more fun when capital could just abuse unknowing labor &lt;sigh&gt;",
+          "createdAt": "2026-12-14T20:11:44.000Z",
+          "url": "https://x.com/mattturck/status/2132569245603045706",
+          "likes": 37,
+          "retweets": 0,
+          "replies": 15,
           "isQuote": false,
           "quotedTweetId": null
+        },
+        {
+          "id": "2132486500084494343",
+          "text": "Truly a thing of beauty when a business keeps accelerating and compounding at scale.  Congrats @ceo_clickhouse and team. https://t.co/4z98KiXvYj",
+          "createdAt": "2026-12-14T14:42:55.000Z",
+          "url": "https://x.com/mattturck/status/2132486500084494343",
+          "likes": 51,
+          "retweets": 4,
+          "replies": 2,
+          "isQuote": true,
+          "quotedTweetId": "2132477242366165279"
         }
       ]
     },
@@ -418,29 +314,40 @@
       "source": "x",
       "name": "Zara Zhang",
       "handle": "zarazhangrui",
-      "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
       "tweets": [
         {
-          "id": "2131510289493622913",
-          "text": "latest exploration for personal website https://t.co/CyhNn0R99G",
-          "createdAt": "2026-12-11T22:03:49.000Z",
-          "url": "https://x.com/zarazhangrui/status/2131510289493622913",
-          "likes": 60,
-          "retweets": 1,
-          "replies": 4,
+          "id": "2132711133861847322",
+          "text": "Watch on YouTube: https://t.co/Tzc6TiPE6S",
+          "createdAt": "2026-12-15T05:35:32.000Z",
+          "url": "https://x.com/zarazhangrui/status/2132711133861847322",
+          "likes": 9,
+          "retweets": 0,
+          "replies": 0,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2131493777907003718",
-          "text": "AI is turning everyone into sameness\n\nPeople need a better way to express their individuality and taste https://t.co/DNKiNgWY8S",
-          "createdAt": "2026-12-11T20:58:12.000Z",
-          "url": "https://x.com/zarazhangrui/status/2131493777907003718",
-          "likes": 165,
-          "retweets": 10,
-          "replies": 26,
+          "id": "2132711008917688417",
+          "text": "Step-by-step tutorial on how I made this: https://t.co/7mncnXmnJt",
+          "createdAt": "2026-12-15T05:35:03.000Z",
+          "url": "https://x.com/zarazhangrui/status/2132711008917688417",
+          "likes": 14,
+          "retweets": 0,
+          "replies": 2,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2132707199801819352",
+          "text": "https://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU",
+          "createdAt": "2026-12-15T05:19:54.000Z",
+          "url": "https://x.com/zarazhangrui/status/2132707199801819352",
+          "likes": 76,
+          "retweets": 2,
+          "replies": 20,
           "isQuote": true,
-          "quotedTweetId": "2131410704720892208"
+          "quotedTweetId": "2113148949842534482"
         }
       ]
     },
@@ -451,15 +358,15 @@
       "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
       "tweets": [
         {
-          "id": "2131605451796275568",
-          "text": "I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here..\n\nWhat’s default vs latest vs 6.3 Astra?\n\nEven someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what 😅 https://t.co/S4lyoRsibN",
-          "createdAt": "2026-12-12T04:21:57.000Z",
-          "url": "https://x.com/nikunj/status/2131605451796275568",
-          "likes": 19,
+          "id": "2132622765471719935",
+          "text": "The magic box has finally arrived.. \n\nAnd its no surprise its @AriX and the Sky team that have delivered it. \n\nCan’t wait to try this out! \n\nFull post from Oct 24: https://t.co/DOiGK70JWQ https://t.co/LRa1Kfkwt6 https://t.co/AeHS90Le87",
+          "createdAt": "2026-12-14T23:44:24.000Z",
+          "url": "https://x.com/nikunj/status/2132622765471719935",
+          "likes": 16,
           "retweets": 0,
-          "replies": 5,
-          "isQuote": false,
-          "quotedTweetId": null
+          "replies": 0,
+          "isQuote": true,
+          "quotedTweetId": "2132557293476823050"
         }
       ]
     },
@@ -470,15 +377,15 @@
       "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
       "tweets": [
         {
-          "id": "2131510053069087090",
-          "text": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
-          "createdAt": "2026-12-11T22:02:52.000Z",
-          "url": "https://x.com/steipete/status/2131510053069087090",
-          "likes": 1183,
-          "retweets": 37,
-          "replies": 70,
+          "id": "2132570587646365909",
+          "text": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+          "createdAt": "2026-12-14T20:17:03.000Z",
+          "url": "https://x.com/steipete/status/2132570587646365909",
+          "likes": 2407,
+          "retweets": 87,
+          "replies": 122,
           "isQuote": true,
-          "quotedTweetId": "2131480908494741941"
+          "quotedTweetId": "2132557293476823050"
         }
       ]
     },
@@ -489,37 +396,67 @@
       "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
       "tweets": [
         {
-          "id": "2131471281119977977",
-          "text": "Astra 6.3 seems to have more casual and relatable writing patterns than 6.2 and every other frontier model\n\nit tends to use \"you\" and talk about concrete things in the world much more than other models: https://t.co/6NKDicvDYb",
-          "createdAt": "2026-12-11T19:28:48.000Z",
-          "url": "https://x.com/danshipper/status/2131471281119977977",
-          "likes": 96,
-          "retweets": 4,
-          "replies": 14,
+          "id": "2132646244057034927",
+          "text": "read our full take on @every: https://t.co/xjbqR3dBHL",
+          "createdAt": "2026-12-15T01:17:41.000Z",
+          "url": "https://x.com/danshipper/status/2132646244057034927",
+          "likes": 3,
+          "retweets": 0,
+          "replies": 0,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2131471022029160857",
-          "text": "here's how Astra 6.3 writes vs other frontier models\n\neach line is a sentence as long as its word count, when a new sentence starts the line turns right. grey is meta commentary\n\nyou can see astra has short sentences and short answers. its concision is its strenght and its weakness\n\nyou can also see why people love Neon—its shapes are just fresh:",
-          "createdAt": "2026-12-11T19:27:47.000Z",
-          "url": "https://x.com/danshipper/status/2131471022029160857",
-          "likes": 370,
-          "retweets": 7,
-          "replies": 18,
+          "id": "2132636143149887702",
+          "text": "my vibe check of Skydive from OpenAI: https://t.co/Uq4E1YwkNx",
+          "createdAt": "2026-12-15T00:37:33.000Z",
+          "url": "https://x.com/danshipper/status/2132636143149887702",
+          "likes": 627,
+          "retweets": 31,
+          "replies": 40,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2131469106389905879",
-          "text": "really interesting perspective on Astra 6.3 from Katie: https://t.co/NdWotjyv9f",
-          "createdAt": "2026-12-11T19:20:10.000Z",
-          "url": "https://x.com/danshipper/status/2131469106389905879",
-          "likes": 51,
-          "retweets": 2,
-          "replies": 1,
+          "id": "2132616806405726342",
+          "text": "op eds by famous people have always been largely ghost written \n\nnow it’s just cheaper https://t.co/Fm3bQuKeL7",
+          "createdAt": "2026-12-14T23:20:43.000Z",
+          "url": "https://x.com/danshipper/status/2132616806405726342",
+          "likes": 16,
+          "retweets": 1,
+          "replies": 7,
           "isQuote": true,
-          "quotedTweetId": "2131467795992842345"
+          "quotedTweetId": "2132536378907140232"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "tweets": [
+        {
+          "id": "2132698868924170478",
+          "text": "I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now.\n\nAnd yes sure, let's keep on talking about SiriAI which can't even do speech-to-text.",
+          "createdAt": "2026-12-15T04:46:48.000Z",
+          "url": "https://x.com/adityaag/status/2132698868924170478",
+          "likes": 91,
+          "retweets": 1,
+          "replies": 13,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2132617294014734762",
+          "text": "So much tech commentary is focused on \"What does it all mean?\", \"When will it happen?\" etc etc\n\nThe answer is \"No one knows, just chill, more will be revealed\".",
+          "createdAt": "2026-12-14T23:22:39.000Z",
+          "url": "https://x.com/adityaag/status/2132617294014734762",
+          "likes": 16,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     },
@@ -530,43 +467,84 @@
       "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
       "tweets": [
         {
-          "id": "2131570395572842785",
-          "text": "check out its wave simulation lol\n\nhttps://t.co/B9xYkTdpug",
-          "createdAt": "2026-12-12T02:02:39.000Z",
-          "url": "https://x.com/sama/status/2131570395572842785",
-          "likes": 590,
-          "retweets": 11,
-          "replies": 54,
+          "id": "2132570430586376613",
+          "text": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+          "createdAt": "2026-12-14T20:16:26.000Z",
+          "url": "https://x.com/sama/status/2132570430586376613",
+          "likes": 16328,
+          "retweets": 523,
+          "replies": 1025,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2131569901655429287",
-          "text": "GPT-5.2 launched a year ago today\n\n🫡",
-          "createdAt": "2026-12-12T02:00:41.000Z",
-          "url": "https://x.com/sama/status/2131569901655429287",
-          "likes": 7776,
-          "retweets": 262,
-          "replies": 456,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2131546209353634026",
-          "text": "i love to see this https://t.co/RRkc0cm1sl",
-          "createdAt": "2026-12-12T00:26:33.000Z",
-          "url": "https://x.com/sama/status/2131546209353634026",
-          "likes": 3625,
-          "retweets": 128,
-          "replies": 287,
+          "id": "2132547936395403413",
+          "text": "This is not our Christmas present, but I am nonetheless very very happy about it. https://t.co/oa8eH6Vtue",
+          "createdAt": "2026-12-14T18:47:03.000Z",
+          "url": "https://x.com/sama/status/2132547936395403413",
+          "likes": 9934,
+          "retweets": 295,
+          "replies": 997,
           "isQuote": true,
-          "quotedTweetId": "2131517223546114160"
+          "quotedTweetId": "2132537083780825269"
+        },
+        {
+          "id": "2132515465570419164",
+          "text": "got some magic for you today! https://t.co/oxRJHVpNHe",
+          "createdAt": "2026-12-14T16:38:01.000Z",
+          "url": "https://x.com/sama/status/2132515465570419164",
+          "likes": 10833,
+          "retweets": 459,
+          "replies": 899,
+          "isQuote": true,
+          "quotedTweetId": "2132513502808182876"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Claude",
+      "handle": "claudeai",
+      "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "tweets": [
+        {
+          "id": "2132534218920202273",
+          "text": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later.\n\nUpdate the Claude app and ask for a Home Screen widget to get started: https://t.co/mTkBzw4rqE",
+          "createdAt": "2026-12-14T17:52:33.000Z",
+          "url": "https://x.com/claudeai/status/2132534218920202273",
+          "likes": 1246,
+          "retweets": 18,
+          "replies": 20,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2132534216324006208",
+          "text": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle. https://t.co/9TGiyy4JWA",
+          "createdAt": "2026-12-14T17:52:32.000Z",
+          "url": "https://x.com/claudeai/status/2132534216324006208",
+          "likes": 1773,
+          "retweets": 64,
+          "replies": 26,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2132534213522149429",
+          "text": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC",
+          "createdAt": "2026-12-14T17:52:31.000Z",
+          "url": "https://x.com/claudeai/status/2132534213522149429",
+          "likes": 71925,
+          "retweets": 4192,
+          "replies": 1220,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     }
   ],
   "stats": {
     "xBuilders": 18,
-    "totalTweets": 38
+    "totalTweets": 36
   }
 }
