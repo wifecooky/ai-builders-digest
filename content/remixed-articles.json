@@ -1,389 +1,419 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "summary": "",
   "items": [
     {
-      "id": "thsottiaux-2026-12-16",
+      "id": "claudeai-2026-12-17",
       "source": "X",
-      "authorName": "Thibault Sottiaux",
-      "authorHandle": "thsottiaux",
-      "authorBio": "Codex & ChatGPT @OpenAI",
-      "title": "Thibault Sottiaux",
+      "authorName": "Claude",
+      "authorHandle": "claudeai",
+      "authorBio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+      "title": "Claude",
       "suggestedTitle": "",
-      "suggestedSummary": "Skydive + GPT-6.3 Astra in persistent mode",
+      "suggestedSummary": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support.\n\nFounder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR\n\nClaude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA",
       "tweets": [
         {
-          "url": "https://x.com/thsottiaux/status/2132943121143239029",
-          "text": "Skydive + GPT-6.3 Astra in persistent mode",
-          "likes": 8305,
-          "retweets": 190
+          "url": "https://x.com/claudeai/status/2133299265791316265",
+          "text": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support.\n\nFounder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR",
+          "likes": 3419,
+          "retweets": 262
+        },
+        {
+          "url": "https://x.com/claudeai/status/2133249367868092649",
+          "text": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA",
+          "likes": 8409,
+          "retweets": 474
         }
       ],
-      "publishedAt": "2026-12-15T20:57:22.000Z",
+      "publishedAt": "2026-12-16T20:32:34.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "trq212-2026-12-16",
+      "id": "trq212-2026-12-17",
       "source": "X",
       "authorName": "Thariq",
       "authorHandle": "trq212",
       "authorBio": "at your service @openai, formerly Claude Code @anthropicai",
       "title": "Thariq",
       "suggestedTitle": "",
-      "suggestedSummary": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+      "suggestedSummary": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes\n\nyou can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc\n\nit doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them\n\ncodex will enable people to make truly original art faster and better",
       "tweets": [
         {
-          "url": "https://x.com/trq212/status/2133000468104413515",
-          "text": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
-          "likes": 3756,
-          "retweets": 114
+          "url": "https://x.com/trq212/status/2133367730829152601",
+          "text": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes\n\nyou can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc\n\nit doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them\n\ncodex will enable people to make truly original art faster and better",
+          "likes": 1683,
+          "retweets": 80
         }
       ],
-      "publishedAt": "2026-12-16T00:45:15.000Z",
+      "publishedAt": "2026-12-17T01:04:37.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "mattturck-2026-12-16",
+      "id": "sama-2026-12-17",
       "source": "X",
-      "authorName": "Matt Turck",
-      "authorHandle": "mattturck",
-      "authorBio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
-      "title": "Matt Turck",
+      "authorName": "Sam Altman",
+      "authorHandle": "sama",
+      "authorBio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "title": "Sam Altman",
       "suggestedTitle": "",
-      "suggestedSummary": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
+      "suggestedSummary": "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)\n\nWe were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.\n\nhttps://t.co/TS2shBlIne https://t.co/3OnD1EVRQe",
       "tweets": [
         {
-          "url": "https://x.com/mattturck/status/2132889776088817790",
-          "text": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
-          "likes": 536,
-          "retweets": 31
-        }
-      ],
-      "publishedAt": "2026-12-15T17:25:24.000Z",
-      "category": "builderInsights"
-    },
-    {
-      "id": "steipete-2026-12-16",
-      "source": "X",
-      "authorName": "Peter Steinberger",
-      "authorHandle": "steipete",
-      "authorBio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
-      "title": "Peter Steinberger",
-      "suggestedTitle": "",
-      "suggestedSummary": "slick. https://t.co/QPFxEKaaGJ",
-      "tweets": [
-        {
-          "url": "https://x.com/steipete/status/2132972106111762749",
-          "text": "slick. https://t.co/QPFxEKaaGJ",
-          "likes": 489,
-          "retweets": 19
-        }
-      ],
-      "publishedAt": "2026-12-15T22:52:33.000Z",
-      "category": "builderInsights"
-    },
-    {
-      "id": "amasad-2026-12-16",
-      "source": "X",
-      "authorName": "Amjad Masad",
-      "authorHandle": "amasad",
-      "authorBio": "ceo @replit. civilizationist",
-      "title": "Amjad Masad",
-      "suggestedTitle": "",
-      "suggestedSummary": "The number one question I get since starting Replit:\n\nIs Replit built with Replit?\n\nIt's even more radical now: Nearly all work at Replit is done in Replit.\n\nMega-bootstrapping. https://t.co/uvtJPgl7ct\n\nWe asked Replit Missions to optimize our own billing infrastructure.\n\nIt made billing 9x faster for our biggest customers, reduced database writes by 77%, and formally proved the billing math correct in Lean. https://t.co/DUck0rwqEA\n\nIf the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?",
-      "tweets": [
-        {
-          "url": "https://x.com/amasad/status/2132897122131612024",
-          "text": "The number one question I get since starting Replit:\n\nIs Replit built with Replit?\n\nIt's even more radical now: Nearly all work at Replit is done in Replit.\n\nMega-bootstrapping. https://t.co/uvtJPgl7ct",
-          "likes": 314,
-          "retweets": 23
+          "url": "https://x.com/sama/status/2133338224638742597",
+          "text": "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
+          "likes": 1318,
+          "retweets": 34
         },
         {
-          "url": "https://x.com/amasad/status/2132894608556486732",
-          "text": "We asked Replit Missions to optimize our own billing infrastructure.\n\nIt made billing 9x faster for our biggest customers, reduced database writes by 77%, and formally proved the billing math correct in Lean. https://t.co/DUck0rwqEA",
-          "likes": 140,
-          "retweets": 8
+          "url": "https://x.com/sama/status/2133338112294302061",
+          "text": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+          "likes": 13592,
+          "retweets": 479
         },
         {
-          "url": "https://x.com/amasad/status/2132865247400616144",
-          "text": "If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?",
-          "likes": 3041,
-          "retweets": 128
+          "url": "https://x.com/sama/status/2133329653511401622",
+          "text": "https://t.co/TS2shBlIne https://t.co/3OnD1EVRQe",
+          "likes": 15141,
+          "retweets": 524
         }
       ],
-      "publishedAt": "2026-12-15T17:54:35.000Z",
+      "publishedAt": "2026-12-16T23:07:22.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "joshwoodward-2026-12-16",
-      "source": "X",
-      "authorName": "Josh Woodward",
-      "authorHandle": "joshwoodward",
-      "authorBio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-      "title": "Josh Woodward",
-      "suggestedTitle": "",
-      "suggestedSummary": "Fixed two bugs overnight while holding at &lt;50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08\n\n🎉 Now rolling out: Gemini Decision 2\n\nDon’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.\n\nWhat’s new:\n- SOTA decision model\n- much faster (143 ms median)\n- better accuracy\n\n🎉 Now rolling out: Lyria 4 (“Nano Banana for music”)\n\nLyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over. Try the full experience in @GoogleFlowMusic (https://t.co/GSccY9Gb8j) or the Gemini API.\n\nWhat’s new:\n- conversational editing of stems, genres, lyrics\n- studio-grade 48kHz tracks up to 5 minutes\n- lyric translation in 28 languages\n- turn a hummed melody into an instrument\n- inpainting and extending\n- co-created with artists",
-      "tweets": [
-        {
-          "url": "https://x.com/joshwoodward/status/2133035614996185445",
-          "text": "Fixed two bugs overnight while holding at &lt;50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08",
-          "likes": 336,
-          "retweets": 11
-        },
-        {
-          "url": "https://x.com/joshwoodward/status/2132967719947633087",
-          "text": "🎉 Now rolling out: Gemini Decision 2\n\nDon’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.\n\nWhat’s new:\n- SOTA decision model\n- much faster (143 ms median)\n- better accuracy",
-          "likes": 427,
-          "retweets": 15
-        },
-        {
-          "url": "https://x.com/joshwoodward/status/2132899782121365980",
-          "text": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”)\n\nLyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over. Try the full experience in @GoogleFlowMusic (https://t.co/GSccY9Gb8j) or the Gemini API.\n\nWhat’s new:\n- conversational editing of stems, genres, lyrics\n- studio-grade 48kHz tracks up to 5 minutes\n- lyric translation in 28 languages\n- turn a hummed melody into an instrument\n- inpainting and extending\n- co-created with artists",
-          "likes": 928,
-          "retweets": 85
-        }
-      ],
-      "publishedAt": "2026-12-16T03:04:55.000Z",
-      "category": "builderInsights"
-    },
-    {
-      "id": "GoogleLabs-2026-12-16",
-      "source": "X",
-      "authorName": "Google Labs",
-      "authorHandle": "GoogleLabs",
-      "authorBio": "Google’s home for our latest AI tools and experiments.",
-      "title": "Google Labs",
-      "suggestedTitle": "",
-      "suggestedSummary": "🎶 Lyria 4 is available now in Google Flow Music 🎵\n\n🎙️ Try it todayyyyy\n\n(note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc) https://t.co/eLbpWxTyAv",
-      "tweets": [
-        {
-          "url": "https://x.com/GoogleLabs/status/2132900886397796709",
-          "text": "🎶 Lyria 4 is available now in Google Flow Music 🎵\n\n🎙️ Try it todayyyyy\n\n(note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc) https://t.co/eLbpWxTyAv",
-          "likes": 308,
-          "retweets": 19
-        }
-      ],
-      "publishedAt": "2026-12-15T18:09:33.000Z",
-      "category": "builderInsights"
-    },
-    {
-      "id": "ryolu-2026-12-16",
-      "source": "X",
-      "authorName": "Ryo Lu",
-      "authorHandle": "ryolu_",
-      "authorBio": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
-      "title": "Ryo Lu",
-      "suggestedTitle": "",
-      "suggestedSummary": "added ferries, towns, better lighting\nalso as a mac screensaver\n\ndownload here: https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI",
-      "tweets": [
-        {
-          "url": "https://x.com/ryolu_/status/2133033327535984686",
-          "text": "added ferries, towns, better lighting\nalso as a mac screensaver\n\ndownload here: https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI",
-          "likes": 161,
-          "retweets": 2
-        }
-      ],
-      "publishedAt": "2026-12-16T02:55:49.000Z",
-      "category": "builderInsights"
-    },
-    {
-      "id": "swyx-2026-12-16",
-      "source": "X",
-      "authorName": "Swyx",
-      "authorHandle": "swyx",
-      "authorBio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
-      "title": "Swyx",
-      "suggestedTitle": "",
-      "suggestedSummary": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1",
-      "tweets": [
-        {
-          "url": "https://x.com/swyx/status/2132969891343090109",
-          "text": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1",
-          "likes": 56,
-          "retweets": 1
-        }
-      ],
-      "publishedAt": "2026-12-15T22:43:45.000Z",
-      "category": "builderInsights"
-    },
-    {
-      "id": "garrytan-2026-12-16",
+      "id": "garrytan-2026-12-17",
       "source": "X",
       "authorName": "Garry Tan",
       "authorHandle": "garrytan",
       "authorBio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
       "title": "Garry Tan",
       "suggestedTitle": "",
-      "suggestedSummary": "This has been pretty amazing for analyzing video https://t.co/z0aLZrEGZj\n\nIt’s a pattern 😞 https://t.co/iuTmSIpIOs\n\nWe need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who increase the cycle of doing drugs until you die on the streets https://t.co/TLswlW8khf",
+      "suggestedSummary": "Current model meta IMO\n\nAstra 6.3 CEO and science researcher \nGemini Neon software engineer\nOpus 5.5 curdmudgeon engineering manager and adversarial neckbeard\n\nAdding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. \n\nSome days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3KBAPd\n\nAGI is already having an incredible impact on all fields not just software. \n\nLook at the strides in history by @ResObscura https://t.co/gLSyYolzWu",
       "tweets": [
         {
-          "url": "https://x.com/garrytan/status/2133080111771713882",
-          "text": "This has been pretty amazing for analyzing video https://t.co/z0aLZrEGZj",
-          "likes": 52,
-          "retweets": 2
+          "url": "https://x.com/garrytan/status/2133403410716312054",
+          "text": "Current model meta IMO\n\nAstra 6.3 CEO and science researcher \nGemini Neon software engineer\nOpus 5.5 curdmudgeon engineering manager and adversarial neckbeard",
+          "likes": 868,
+          "retweets": 27
         },
         {
-          "url": "https://x.com/garrytan/status/2133040192802226534",
-          "text": "It’s a pattern 😞 https://t.co/iuTmSIpIOs",
-          "likes": 101,
-          "retweets": 3
+          "url": "https://x.com/garrytan/status/2133334907284070621",
+          "text": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. \n\nSome days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3KBAPd",
+          "likes": 298,
+          "retweets": 8
         },
         {
-          "url": "https://x.com/garrytan/status/2133009425653010533",
-          "text": "We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who increase the cycle of doing drugs until you die on the streets https://t.co/TLswlW8khf",
-          "likes": 47,
-          "retweets": 2
+          "url": "https://x.com/garrytan/status/2133234439698416061",
+          "text": "AGI is already having an incredible impact on all fields not just software. \n\nLook at the strides in history by @ResObscura https://t.co/gLSyYolzWu",
+          "likes": 95,
+          "retweets": 6
         }
       ],
-      "publishedAt": "2026-12-16T06:01:44.000Z",
+      "publishedAt": "2026-12-17T03:26:24.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "nikunj-2026-12-16",
+      "id": "joshwoodward-2026-12-17",
       "source": "X",
-      "authorName": "Nikunj Kothari",
-      "authorHandle": "nikunj",
-      "authorBio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
-      "title": "Nikunj Kothari",
+      "authorName": "Josh Woodward",
+      "authorHandle": "joshwoodward",
+      "authorBio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "title": "Josh Woodward",
       "suggestedTitle": "",
-      "suggestedSummary": "I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. \n\nBut what’s the joy of simply being a hit job for a megaphone?\n\nToo many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!\n\nTextile shopping is so much fun\n\n📍old city, ahmedabad https://t.co/3mZpyXFHfI",
+      "suggestedSummary": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA\n\nYay! https://t.co/PnSP4zGU1y\n\n🎉 Now rolling out: Immersive Audio Overviews in Notebook\n\nOur biggest upgrade yet to our original podcast format:\n\n- add music and sound effects\n- add up to 10 hosts\n- define their roles (co-anchors, host+guest, etc)\n\nThis is now available to Pro and Ultra users on mobile & web and rolling out to Free users over the coming weeks. \n\nTry it out and let us know what you think!",
       "tweets": [
         {
-          "url": "https://x.com/nikunj/status/2133047400021565891",
-          "text": "I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. \n\nBut what’s the joy of simply being a hit job for a megaphone?\n\nToo many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!",
-          "likes": 38,
-          "retweets": 0
+          "url": "https://x.com/joshwoodward/status/2133435077417943283",
+          "text": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA",
+          "likes": 272,
+          "retweets": 11
         },
         {
-          "url": "https://x.com/nikunj/status/2132790095212327181",
-          "text": "Textile shopping is so much fun\n\n📍old city, ahmedabad https://t.co/3mZpyXFHfI",
-          "likes": 215,
-          "retweets": 4
+          "url": "https://x.com/joshwoodward/status/2133398421965017184",
+          "text": "Yay! https://t.co/PnSP4zGU1y",
+          "likes": 141,
+          "retweets": 1
+        },
+        {
+          "url": "https://x.com/joshwoodward/status/2133262953063534669",
+          "text": "🎉 Now rolling out: Immersive Audio Overviews in Notebook\n\nOur biggest upgrade yet to our original podcast format:\n\n- add music and sound effects\n- add up to 10 hosts\n- define their roles (co-anchors, host+guest, etc)\n\nThis is now available to Pro and Ultra users on mobile & web and rolling out to Free users over the coming weeks. \n\nTry it out and let us know what you think!",
+          "likes": 464,
+          "retweets": 43
         }
       ],
-      "publishedAt": "2026-12-16T03:51:44.000Z",
+      "publishedAt": "2026-12-17T05:32:14.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "petergyang-2026-12-16",
+      "id": "rauchg-2026-12-17",
+      "source": "X",
+      "authorName": "Guillermo Rauch",
+      "authorHandle": "rauchg",
+      "authorBio": "@vercel CEO",
+      "title": "Guillermo Rauch",
+      "suggestedTitle": "",
+      "suggestedSummary": "I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer.\n\nAs former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years.\n\nExcited to build the next chapter of Vercel together\nhttps://t.co/Ls52XWNwcL\n\nWe're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX\n\nMaking the fastest deployment infrastructure in the world pushes us to improve the entire stack. Here's our writeup on diagnosing, patching and contributing a fix to the Linux kernel https://t.co/QczapET6jV",
+      "tweets": [
+        {
+          "url": "https://x.com/rauchg/status/2133355992280887723",
+          "text": "I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer.\n\nAs former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years.\n\nExcited to build the next chapter of Vercel together\nhttps://t.co/Ls52XWNwcL",
+          "likes": 274,
+          "retweets": 8
+        },
+        {
+          "url": "https://x.com/rauchg/status/2133315860152631532",
+          "text": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
+          "likes": 174,
+          "retweets": 4
+        },
+        {
+          "url": "https://x.com/rauchg/status/2133314906212745528",
+          "text": "Making the fastest deployment infrastructure in the world pushes us to improve the entire stack. Here's our writeup on diagnosing, patching and contributing a fix to the Linux kernel https://t.co/QczapET6jV",
+          "likes": 178,
+          "retweets": 5
+        }
+      ],
+      "publishedAt": "2026-12-17T00:17:59.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "bcherny-2026-12-17",
+      "source": "X",
+      "authorName": "Boris Cherny",
+      "authorHandle": "bcherny",
+      "authorBio": "Claude @anthropicai",
+      "title": "Boris Cherny",
+      "suggestedTitle": "",
+      "suggestedSummary": "Another possible name for this: tech deflation\n\nAs models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+      "tweets": [
+        {
+          "url": "https://x.com/bcherny/status/2133392876956704898",
+          "text": "Another possible name for this: tech deflation",
+          "likes": 256,
+          "retweets": 5
+        },
+        {
+          "url": "https://x.com/bcherny/status/2133385146942529738",
+          "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+          "likes": 5204,
+          "retweets": 290
+        }
+      ],
+      "publishedAt": "2026-12-17T02:44:33.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "swyx-2026-12-17",
+      "source": "X",
+      "authorName": "Swyx",
+      "authorHandle": "swyx",
+      "authorBio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "title": "Swyx",
+      "suggestedTitle": "",
+      "suggestedSummary": "just caught one of the weird bot accounts on our youtube leaking their prompt\n\nwhy do people do this? https://t.co/6Kr97NXVmK",
+      "tweets": [
+        {
+          "url": "https://x.com/swyx/status/2133250191809712613",
+          "text": "just caught one of the weird bot accounts on our youtube leaking their prompt\n\nwhy do people do this? https://t.co/6Kr97NXVmK",
+          "likes": 112,
+          "retweets": 1
+        }
+      ],
+      "publishedAt": "2026-12-16T17:17:34.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "amasad-2026-12-17",
+      "source": "X",
+      "authorName": "Amjad Masad",
+      "authorHandle": "amasad",
+      "authorBio": "ceo @replit. civilizationist",
+      "title": "Amjad Masad",
+      "suggestedTitle": "",
+      "suggestedSummary": "Code Reviews! https://t.co/oThJthMLUB\n\nI always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.\n\nWe’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.\n\nWelcome to Replit!",
+      "tweets": [
+        {
+          "url": "https://x.com/amasad/status/2133349175890940399",
+          "text": "Code Reviews! https://t.co/oThJthMLUB",
+          "likes": 70,
+          "retweets": 4
+        },
+        {
+          "url": "https://x.com/amasad/status/2133238550019653859",
+          "text": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.\n\nWe’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.\n\nWelcome to Replit!",
+          "likes": 178,
+          "retweets": 16
+        }
+      ],
+      "publishedAt": "2026-12-16T23:50:53.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "petergyang-2026-12-17",
       "source": "X",
       "authorName": "Peter Yang",
       "authorHandle": "petergyang",
       "authorBio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
       "title": "Peter Yang",
       "suggestedTitle": "",
-      "suggestedSummary": "Sus gmail sus https://t.co/UQfpl5xwPy\n\nI hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like.\n\nSuperhero AI CGI slop fest gets real old real fast - last good superhero movie I watched was Logan. https://t.co/0N9FmJK99L\n\nI spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:\n\n1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game.\n\n2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.\n\nIf you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.\n\nI haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.",
+      "suggestedSummary": "Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. \n\nThis year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment.\n\nSo I don't think the shipping is slowly down anytime soon.",
       "tweets": [
         {
-          "url": "https://x.com/petergyang/status/2133052013672091845",
-          "text": "Sus gmail sus https://t.co/UQfpl5xwPy",
-          "likes": 16,
-          "retweets": 3
-        },
-        {
-          "url": "https://x.com/petergyang/status/2133026644139106697",
-          "text": "I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like.\n\nSuperhero AI CGI slop fest gets real old real fast - last good superhero movie I watched was Logan. https://t.co/0N9FmJK99L",
-          "likes": 163,
-          "retweets": 6
-        },
-        {
-          "url": "https://x.com/petergyang/status/2132996647269605812",
-          "text": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:\n\n1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game.\n\n2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.\n\nIf you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.\n\nI haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.",
-          "likes": 295,
-          "retweets": 13
+          "url": "https://x.com/petergyang/status/2133382542690857284",
+          "text": "Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. \n\nThis year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment.\n\nSo I don't think the shipping is slowly down anytime soon.",
+          "likes": 75,
+          "retweets": 2
         }
       ],
-      "publishedAt": "2026-12-16T04:10:04.000Z",
+      "publishedAt": "2026-12-17T02:03:29.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "levie-2026-12-16",
+      "id": "nikunj-2026-12-17",
       "source": "X",
-      "authorName": "Aaron Levie",
-      "authorHandle": "levie",
-      "authorBio": "ceo @box - your business lives in content. unleash it with AI",
-      "title": "Aaron Levie",
+      "authorName": "Nikunj Kothari",
+      "authorHandle": "nikunj",
+      "authorBio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "title": "Nikunj Kothari",
       "suggestedTitle": "",
-      "suggestedSummary": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.\n\nThings will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change.\n\nWe’re seeing signs of this in search, finance, infra, coding, 3D modeling, and other categories but the list will eventually be far longer. Cyber, manufacturing, life sciences, commerce, knowledge worker tools, and on and on. \n\nEssentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.\n\nThe internet and software will largely be built primarily for agents to be productive over time.",
+      "suggestedSummary": "Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. \n\nExpect to hear about their work in the upcoming year.. or maybe not since they largely crush in silence 🫡 https://t.co/aQX0MLxNIi",
       "tweets": [
         {
-          "url": "https://x.com/levie/status/2133084083085312409",
-          "text": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.\n\nThings will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change.\n\nWe’re seeing signs of this in search, finance, infra, coding, 3D modeling, and other categories but the list will eventually be far longer. Cyber, manufacturing, life sciences, commerce, knowledge worker tools, and on and on. \n\nEssentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.\n\nThe internet and software will largely be built primarily for agents to be productive over time.",
-          "likes": 11,
+          "url": "https://x.com/nikunj/status/2133348631482859976",
+          "text": "Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. \n\nExpect to hear about their work in the upcoming year.. or maybe not since they largely crush in silence 🫡 https://t.co/aQX0MLxNIi",
+          "likes": 75,
           "retweets": 0
         }
       ],
-      "publishedAt": "2026-12-16T06:17:30.000Z",
+      "publishedAt": "2026-12-16T23:48:44.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "danshipper-2026-12-16",
+      "id": "adityaag-2026-12-17",
       "source": "X",
-      "authorName": "Dan Shipper",
-      "authorHandle": "danshipper",
-      "authorBio": "ceo @every | the only subscription you need to stay at the edge of AI",
-      "title": "Dan Shipper",
+      "authorName": "Aditya Agarwal",
+      "authorHandle": "adityaag",
+      "authorBio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "title": "Aditya Agarwal",
       "suggestedTitle": "",
-      "suggestedSummary": "awesome conversation!! https://t.co/vGsS7OU744\n\nwent on @gregisenberg's pod to talk about Skydive https://t.co/vypfom2D9y\n\n@Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experiences we've ever published \n\nextremely proud of this team!! @lauraentis @dealville and many more",
+      "suggestedSummary": "If you’re working on something most of your friends think is impossible, come find your people at @spc.\n\nWe want to fund your exploration.\n\nGet in touch by January 10th to join us early in the new year.\n\nhttps://t.co/xWaXyqCFGR\n\nI keep hearing about teams building 10x faster with AI.\n\nYet so many of the smartest people I meet are building versions of the same idea.\n\nI’m much more interested in what you’re willing to attempt today that you wouldn’t have touched two years ago.\n\nThis is a big part of why we've refocused @spc exclusively on people working on frontier technologies and markets.\n\nWe’ll miss some extraordinary businesses built in the coming wave of AI adoption. I’m comfortable with that. I think this is a unique moment in technology and we want to commit our time and resources to the people who will fundamentally change what’s possible over the next decade.\n\nThis sort of frontier work often looks a little weird (or risky) at first.\n\nOne of @banburismus_ early demos at @GoodfireAI involved turning up a feature inside Llama 3.3 to make it talk like a pirate.\n\nBeneath that seemingly silly experiment was a profound insight. We could understand and directly manipulate the internal workings of AI models. This week, Goodfire announced a $200M raise to pursue that vision.\n\nIt’s easy to recognize ambition in hindsight. It’s much harder to believe it when all you’ve seen is a model talking like a pirate.\n\nBut if we believe this is a moment for founders to take big risks, we should be willing to take them too.\n\nThis is why we’re rethinking two things about what it takes to pursue frontier work:\n\n1/ The environment.\n\nWe’ve deliberately brought more researchers, scientists, roboticists, and open-source contributors into SPC. Many don’t think of themselves as founders. Some of the most interesting companies we’ve backed started precisely this way.\n\nThere’s something incredibly powerful about spending your days surrounded by people whose ambitions force you to reconsider your own.\n\nAmbition is infectious.\n\n2/ The resources.\n\nWe raised $575M to back people from their first experiment through scale. We’re developing more flexible ways to fund exploration and share technical risk with founders.\n\nWe’re also bringing compute online, starting with $500K in credits and expanding to dedicated clusters for our companies in 2027.\n\nWe'll have more to announce soon on both the environment and resources at SPC.",
       "tweets": [
         {
-          "url": "https://x.com/danshipper/status/2133013637082304718",
-          "text": "awesome conversation!! https://t.co/vGsS7OU744",
-          "likes": 6,
-          "retweets": 1
+          "url": "https://x.com/adityaag/status/2133263629969715230",
+          "text": "If you’re working on something most of your friends think is impossible, come find your people at @spc.\n\nWe want to fund your exploration.\n\nGet in touch by January 10th to join us early in the new year.\n\nhttps://t.co/xWaXyqCFGR",
+          "likes": 28,
+          "retweets": 4
         },
         {
-          "url": "https://x.com/danshipper/status/2133008825062162606",
-          "text": "went on @gregisenberg's pod to talk about Skydive https://t.co/vypfom2D9y",
-          "likes": 35,
-          "retweets": 3
-        },
-        {
-          "url": "https://x.com/danshipper/status/2132911189285843200",
-          "text": "@Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experiences we've ever published \n\nextremely proud of this team!! @lauraentis @dealville and many more",
-          "likes": 15,
-          "retweets": 1
+          "url": "https://x.com/adityaag/status/2133263628061049275",
+          "text": "I keep hearing about teams building 10x faster with AI.\n\nYet so many of the smartest people I meet are building versions of the same idea.\n\nI’m much more interested in what you’re willing to attempt today that you wouldn’t have touched two years ago.\n\nThis is a big part of why we've refocused @spc exclusively on people working on frontier technologies and markets.\n\nWe’ll miss some extraordinary businesses built in the coming wave of AI adoption. I’m comfortable with that. I think this is a unique moment in technology and we want to commit our time and resources to the people who will fundamentally change what’s possible over the next decade.\n\nThis sort of frontier work often looks a little weird (or risky) at first.\n\nOne of @banburismus_ early demos at @GoodfireAI involved turning up a feature inside Llama 3.3 to make it talk like a pirate.\n\nBeneath that seemingly silly experiment was a profound insight. We could understand and directly manipulate the internal workings of AI models. This week, Goodfire announced a $200M raise to pursue that vision.\n\nIt’s easy to recognize ambition in hindsight. It’s much harder to believe it when all you’ve seen is a model talking like a pirate.\n\nBut if we believe this is a moment for founders to take big risks, we should be willing to take them too.\n\nThis is why we’re rethinking two things about what it takes to pursue frontier work:\n\n1/ The environment.\n\nWe’ve deliberately brought more researchers, scientists, roboticists, and open-source contributors into SPC. Many don’t think of themselves as founders. Some of the most interesting companies we’ve backed started precisely this way.\n\nThere’s something incredibly powerful about spending your days surrounded by people whose ambitions force you to reconsider your own.\n\nAmbition is infectious.\n\n2/ The resources.\n\nWe raised $575M to back people from their first experiment through scale. We’re developing more flexible ways to fund exploration and share technical risk with founders.\n\nWe’re also bringing compute online, starting with $500K in credits and expanding to dedicated clusters for our companies in 2027.\n\nWe'll have more to announce soon on both the environment and resources at SPC.",
+          "likes": 162,
+          "retweets": 17
         }
       ],
-      "publishedAt": "2026-12-16T01:37:35.000Z",
+      "publishedAt": "2026-12-16T18:10:58.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "zarazhangrui-2026-12-16",
+      "id": "realmadhugur-2026-12-17",
+      "source": "X",
+      "authorName": "Madhu Guru",
+      "authorHandle": "realmadhuguru",
+      "authorBio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+      "title": "Madhu Guru",
+      "suggestedTitle": "",
+      "suggestedSummary": "kabhi muse-y kabhi gham https://t.co/sKm6fX0Bes",
+      "tweets": [
+        {
+          "url": "https://x.com/realmadhuguru/status/2133238866358485022",
+          "text": "kabhi muse-y kabhi gham https://t.co/sKm6fX0Bes",
+          "likes": 24,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-16T16:32:34.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "zarazhangrui-2026-12-17",
       "source": "X",
       "authorName": "Zara Zhang",
       "authorHandle": "zarazhangrui",
       "authorBio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
       "title": "Zara Zhang",
       "suggestedTitle": "",
-      "suggestedSummary": "Aaand: https://t.co/8UwBYBxLHn",
+      "suggestedSummary": "Watch on YouTube: https://t.co/Tzc6TiPE6S\n\nMade a 8-min step-by-step tutorial on how I made this \n\n(YouTube link below) https://t.co/lKm9W41AYu https://t.co/OAvkfP73TP\n\nso cool! https://t.co/gLPweNwVTq",
       "tweets": [
         {
-          "url": "https://x.com/zarazhangrui/status/2132875238157541643",
-          "text": "Aaand: https://t.co/8UwBYBxLHn",
-          "likes": 0,
+          "url": "https://x.com/zarazhangrui/status/2133355262811771375",
+          "text": "Watch on YouTube: https://t.co/Tzc6TiPE6S",
+          "likes": 6,
           "retweets": 0
+        },
+        {
+          "url": "https://x.com/zarazhangrui/status/2133355046574461414",
+          "text": "Made a 8-min step-by-step tutorial on how I made this \n\n(YouTube link below) https://t.co/lKm9W41AYu https://t.co/OAvkfP73TP",
+          "likes": 110,
+          "retweets": 4
+        },
+        {
+          "url": "https://x.com/zarazhangrui/status/2133354502103482399",
+          "text": "so cool! https://t.co/gLPweNwVTq",
+          "likes": 7,
+          "retweets": 3
         }
       ],
-      "publishedAt": "2026-12-15T16:27:38.000Z",
+      "publishedAt": "2026-12-17T00:15:05.000Z",
       "category": "builderInsights"
     },
     {
-      "id": "httpswwwyout-2026-12-16",
+      "id": "danshipper-2026-12-17",
+      "source": "X",
+      "authorName": "Dan Shipper",
+      "authorHandle": "danshipper",
+      "authorBio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "title": "Dan Shipper",
+      "suggestedTitle": "",
+      "suggestedSummary": "all this and much more in today's @every: https://t.co/kxIiiE3rDj\n\nVIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. \n\nbut Astra 6.3 in Persistent mode is starting to melt our cold hearts. you can do genuinely new things with it, and it's starting to feel weird not  being able to say \"go work on this for 6 hours\"\n\nlfg https://t.co/DZGm4r8OIb",
+      "tweets": [
+        {
+          "url": "https://x.com/danshipper/status/2133336731294253358",
+          "text": "all this and much more in today's @every: https://t.co/kxIiiE3rDj",
+          "likes": 2,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/danshipper/status/2133336668480421945",
+          "text": "VIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. \n\nbut Astra 6.3 in Persistent mode is starting to melt our cold hearts. you can do genuinely new things with it, and it's starting to feel weird not  being able to say \"go work on this for 6 hours\"",
+          "likes": 348,
+          "retweets": 13
+        },
+        {
+          "url": "https://x.com/danshipper/status/2133331879571210580",
+          "text": "lfg https://t.co/DZGm4r8OIb",
+          "likes": 7,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-16T23:01:26.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "httpswwwyout-2026-12-17",
       "source": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "title": "🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
       "url": "https://www.youtube.com/@LatentSpacePod",
       "suggestedTitle": "",
       "suggestedSummary": "",
-      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "publishedAt": "2026-12-17T02:22:56.000Z",
       "category": "podcastHighlights"
     }
   ],
   "metadata": {
-    "totalBuilders": 17,
-    "totalTweets": 30,
+    "totalBuilders": 15,
+    "totalTweets": 31,
     "totalPodcasts": 1,
     "totalBlogs": 0,
-    "generatedAt": "2026-12-16T21:58:32.977Z"
+    "generatedAt": "2026-12-17T18:45:10.007Z"
   }
 }
