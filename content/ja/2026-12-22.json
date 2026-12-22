@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-22",
+  "lang": "ja",
+  "summary": "",
+  "builderInsights": [
+    {
+      "id": "trq212-2026-12-22",
+      "source": "X",
+      "authorName": "Thariq",
+      "authorHandle": "trq212",
+      "authorBio": "at your service @openai, formerly Claude Code @anthropicai",
+      "title": "Thariq",
+      "suggestedTitle": "",
+      "suggestedSummary": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
+      "tweets": [
+        {
+          "url": "https://x.com/trq212/status/2135125305446859146",
+          "text": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
+          "likes": 2546,
+          "retweets": 86
+        }
+      ],
+      "publishedAt": "2026-12-21T21:28:36.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "AmandaAskell-2026-12-22",
+      "source": "X",
+      "authorName": "Amanda Askell",
+      "authorHandle": "AmandaAskell",
+      "authorBio": "Philosopher & ethicist trying to make AI be good @AnthropicAI.\nPersonal account. All opinions come from my training data.",
+      "title": "Amanda Askell",
+      "suggestedTitle": "",
+      "suggestedSummary": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!\n\nhttps://t.co/3LYSNhnd6H",
+      "tweets": [
+        {
+          "url": "https://x.com/AmandaAskell/status/2135103250059989411",
+          "text": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!\n\nhttps://t.co/3LYSNhnd6H",
+          "likes": 1103,
+          "retweets": 157
+        }
+      ],
+      "publishedAt": "2026-12-21T20:00:57.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "rauchg-2026-12-22",
+      "source": "X",
+      "authorName": "Guillermo Rauch",
+      "authorHandle": "rauchg",
+      "authorBio": "@vercel CEO",
+      "title": "Guillermo Rauch",
+      "suggestedTitle": "",
+      "suggestedSummary": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.\n\nFeel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive.\n\n♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him \"Chessi\" (Messi of chess, get it!?)\n\nAt Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.",
+      "tweets": [
+        {
+          "url": "https://x.com/rauchg/status/2135132422383812937",
+          "text": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
+          "likes": 527,
+          "retweets": 32
+        },
+        {
+          "url": "https://x.com/rauchg/status/2135106295145574482",
+          "text": "Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive.\n\n♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him \"Chessi\" (Messi of chess, get it!?)\n\nAt Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.",
+          "likes": 350,
+          "retweets": 12
+        }
+      ],
+      "publishedAt": "2026-12-21T21:56:52.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "amasad-2026-12-22",
+      "source": "X",
+      "authorName": "Amjad Masad",
+      "authorHandle": "amasad",
+      "authorBio": "ceo @replit. civilizationist",
+      "title": "Amjad Masad",
+      "suggestedTitle": "",
+      "suggestedSummary": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK\n\n“Just swarm it. Zerg it. Zerg rush it.”\n\nOr just give Replit a mission. https://t.co/edXZrF2DR5",
+      "tweets": [
+        {
+          "url": "https://x.com/amasad/status/2135163067411640469",
+          "text": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK",
+          "likes": 363,
+          "retweets": 18
+        },
+        {
+          "url": "https://x.com/amasad/status/2135060042953224206",
+          "text": "“Just swarm it. Zerg it. Zerg rush it.”\n\nOr just give Replit a mission. https://t.co/edXZrF2DR5",
+          "likes": 159,
+          "retweets": 12
+        }
+      ],
+      "publishedAt": "2026-12-21T23:58:39.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "GoogleLabs-2026-12-22",
+      "source": "X",
+      "authorName": "Google Labs",
+      "authorHandle": "GoogleLabs",
+      "authorBio": "Google’s home for our latest AI tools and experiments.",
+      "title": "Google Labs",
+      "suggestedTitle": "",
+      "suggestedSummary": "Did we say 63? We meant 113 😘\n\n(now we know how *you'll* be spending the holidays...)\n\nSee the full list of available countries here: https://t.co/xbS1Uv0W23",
+      "tweets": [
+        {
+          "url": "https://x.com/GoogleLabs/status/2135075534812127683",
+          "text": "Did we say 63? We meant 113 😘\n\n(now we know how *you'll* be spending the holidays...)\n\nSee the full list of available countries here: https://t.co/xbS1Uv0W23",
+          "likes": 346,
+          "retweets": 17
+        }
+      ],
+      "publishedAt": "2026-12-21T18:10:49.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "alexalbert-2026-12-22",
+      "source": "X",
+      "authorName": "Alex Albert",
+      "authorHandle": "alexalbert__",
+      "authorBio": "Research @AnthropicAI, host of Inside Anthropic podcast",
+      "title": "Alex Albert",
+      "suggestedTitle": "",
+      "suggestedSummary": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast\"\n\nplus a bunch of technical details on tool access (CPUs, open source libraries like blender)\n\nIt did some crazy stuff to make this like build its own airflow simulation to make sure the water droplets moved around the cars correctly\n\nRacing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW\n\nThis prompt works bc it covers a few main tips for getting high quality outputs:\n- provide the model reference images/allow it to find its own references\n- tell it that it has unlimited time to work and should spend many hours refining it's generation so it doesn't quit early\n- tell it that it should be meticulous with it's rendering + iteration + review process and that even the smallest details matter\n\nWarning that these outputs take a lot of time + tokens to generate! I often kick them off at xhigh/max effort to work overnight",
+      "tweets": [
+        {
+          "url": "https://x.com/alexalbert__/status/2135115181240066430",
+          "text": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast\"\n\nplus a bunch of technical details on tool access (CPUs, open source libraries like blender)\n\nIt did some crazy stuff to make this like build its own airflow simulation to make sure the water droplets moved around the cars correctly",
+          "likes": 327,
+          "retweets": 8
+        },
+        {
+          "url": "https://x.com/alexalbert__/status/2135115179168072052",
+          "text": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
+          "likes": 6785,
+          "retweets": 261
+        },
+        {
+          "url": "https://x.com/alexalbert__/status/2135109377476681749",
+          "text": "This prompt works bc it covers a few main tips for getting high quality outputs:\n- provide the model reference images/allow it to find its own references\n- tell it that it has unlimited time to work and should spend many hours refining it's generation so it doesn't quit early\n- tell it that it should be meticulous with it's rendering + iteration + review process and that even the smallest details matter\n\nWarning that these outputs take a lot of time + tokens to generate! I often kick them off at xhigh/max effort to work overnight",
+          "likes": 63,
+          "retweets": 5
+        }
+      ],
+      "publishedAt": "2026-12-21T20:48:22.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "thsottiaux-2026-12-22",
+      "source": "X",
+      "authorName": "Thibault Sottiaux",
+      "authorHandle": "thsottiaux",
+      "authorBio": "Codex & ChatGPT @OpenAI",
+      "title": "Thibault Sottiaux",
+      "suggestedTitle": "",
+      "suggestedSummary": "https://t.co/rRzUsyFkV8\n\nDaybreak users, what could we improve? Big or small.\n\nBig day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red. https://t.co/OIiE2yNWXz",
+      "tweets": [
+        {
+          "url": "https://x.com/thsottiaux/status/2135244540336316427",
+          "text": "https://t.co/rRzUsyFkV8",
+          "likes": 301,
+          "retweets": 10
+        },
+        {
+          "url": "https://x.com/thsottiaux/status/2135243751832363451",
+          "text": "Daybreak users, what could we improve? Big or small.",
+          "likes": 1352,
+          "retweets": 44
+        },
+        {
+          "url": "https://x.com/thsottiaux/status/2135116346262430156",
+          "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red. https://t.co/OIiE2yNWXz",
+          "likes": 3678,
+          "retweets": 138
+        }
+      ],
+      "publishedAt": "2026-12-22T05:22:23.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "levie-2026-12-22",
+      "source": "X",
+      "authorName": "Aaron Levie",
+      "authorHandle": "levie",
+      "authorBio": "ceo @box - your business lives in content. unleash it with AI",
+      "title": "Aaron Levie",
+      "suggestedTitle": "",
+      "suggestedSummary": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. \n\nAgents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. \n\nThus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. \n\nThere will be ecosystems of software that gets built to make all of these functions far more capable with agents, to the point where you may even have an RSI-style improvement rate in the software that agents use over time. \n\nCyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). \n\nAll of these spaces are going to explode in productivity due to their proximity to code. And more and more domains will be accelerated over time as code eats more of the tasks.",
+      "tweets": [
+        {
+          "url": "https://x.com/levie/status/2135220766698537062",
+          "text": "A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. \n\nAgents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. \n\nThus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. \n\nThere will be ecosystems of software that gets built to make all of these functions far more capable with agents, to the point where you may even have an RSI-style improvement rate in the software that agents use over time. \n\nCyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). \n\nAll of these spaces are going to explode in productivity due to their proximity to code. And more and more domains will be accelerated over time as code eats more of the tasks.",
+          "likes": 210,
+          "retweets": 16
+        }
+      ],
+      "publishedAt": "2026-12-22T03:47:55.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "swyx-2026-12-22",
+      "source": "X",
+      "authorName": "Swyx",
+      "authorHandle": "swyx",
+      "authorBio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "title": "Swyx",
+      "suggestedTitle": "",
+      "suggestedSummary": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)\n\nsonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)\n\nthis is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At\n\nnot quite leader but open source https://t.co/gcjEQtG0Up",
+      "tweets": [
+        {
+          "url": "https://x.com/swyx/status/2135134970553528709",
+          "text": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)\n\nsonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)",
+          "likes": 177,
+          "retweets": 11
+        },
+        {
+          "url": "https://x.com/swyx/status/2135089834607911418",
+          "text": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
+          "likes": 1375,
+          "retweets": 41
+        },
+        {
+          "url": "https://x.com/swyx/status/2135089256511217704",
+          "text": "not quite leader but open source https://t.co/gcjEQtG0Up",
+          "likes": 2,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-21T22:07:00.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "garrytan-2026-12-22",
+      "source": "X",
+      "authorName": "Garry Tan",
+      "authorHandle": "garrytan",
+      "authorBio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+      "title": "Garry Tan",
+      "suggestedTitle": "",
+      "suggestedSummary": "What if ASI makes millions of flowers bloom instead of only one? \n\nIf you ask me this is not just possible but quite probable assuming we fight for open weights, free market access and competition https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS\n\nJoke response: make everyone with this problem at least play Chapter 2 of GTA6 https://t.co/rrBiS2cMM4\n\nYes https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6",
+      "tweets": [
+        {
+          "url": "https://x.com/garrytan/status/2135212958137589999",
+          "text": "What if ASI makes millions of flowers bloom instead of only one? \n\nIf you ask me this is not just possible but quite probable assuming we fight for open weights, free market access and competition https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS",
+          "likes": 107,
+          "retweets": 10
+        },
+        {
+          "url": "https://x.com/garrytan/status/2135198937200099395",
+          "text": "Joke response: make everyone with this problem at least play Chapter 2 of GTA6 https://t.co/rrBiS2cMM4",
+          "likes": 79,
+          "retweets": 2
+        },
+        {
+          "url": "https://x.com/garrytan/status/2135196815456899538",
+          "text": "Yes https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6",
+          "likes": 54,
+          "retweets": 3
+        }
+      ],
+      "publishedAt": "2026-12-22T03:16:54.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "bcherny-2026-12-22",
+      "source": "X",
+      "authorName": "Boris Cherny",
+      "authorHandle": "bcherny",
+      "authorBio": "Claude @anthropicai",
+      "title": "Boris Cherny",
+      "suggestedTitle": "",
+      "suggestedSummary": "Source for the first chart:\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL\n\nOver the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://t.co/71hZVqhROh\n\nWe’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc",
+      "tweets": [
+        {
+          "url": "https://x.com/bcherny/status/2135160429538423287",
+          "text": "Source for the first chart:\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL",
+          "likes": 75,
+          "retweets": 2
+        },
+        {
+          "url": "https://x.com/bcherny/status/2135160262756123032",
+          "text": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://t.co/71hZVqhROh",
+          "likes": 5035,
+          "retweets": 448
+        },
+        {
+          "url": "https://x.com/bcherny/status/2135104183485501802",
+          "text": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc",
+          "likes": 7500,
+          "retweets": 295
+        }
+      ],
+      "publishedAt": "2026-12-21T23:48:10.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "danshipper-2026-12-22",
+      "source": "X",
+      "authorName": "Dan Shipper",
+      "authorHandle": "danshipper",
+      "authorBio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "title": "Dan Shipper",
+      "suggestedTitle": "",
+      "suggestedSummary": "Taylor’s Law https://t.co/nEsKgH3n3b\n\npretty cool to see @TylerNishida’s work in the top tweet here! https://t.co/fIkfnO1Y4A\n\nVibe Check: Opus 5.6 https://t.co/gbZ5zHvfEF",
+      "tweets": [
+        {
+          "url": "https://x.com/danshipper/status/2135195716100424133",
+          "text": "Taylor’s Law https://t.co/nEsKgH3n3b",
+          "likes": 28,
+          "retweets": 1
+        },
+        {
+          "url": "https://x.com/danshipper/status/2135183769107640476",
+          "text": "pretty cool to see @TylerNishida’s work in the top tweet here! https://t.co/fIkfnO1Y4A",
+          "likes": 26,
+          "retweets": 2
+        },
+        {
+          "url": "https://x.com/danshipper/status/2135097674466574463",
+          "text": "Vibe Check: Opus 5.6 https://t.co/gbZ5zHvfEF",
+          "likes": 25,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-22T02:08:23.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "steipete-2026-12-22",
+      "source": "X",
+      "authorName": "Peter Steinberger",
+      "authorHandle": "steipete",
+      "authorBio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "title": "Peter Steinberger",
+      "suggestedTitle": "",
+      "suggestedSummary": "taste is out. getting tight up here. https://t.co/xvT3nKawlu",
+      "tweets": [
+        {
+          "url": "https://x.com/steipete/status/2135259805732491376",
+          "text": "taste is out. getting tight up here. https://t.co/xvT3nKawlu",
+          "likes": 18,
+          "retweets": 1
+        }
+      ],
+      "publishedAt": "2026-12-22T06:23:03.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "zarazhangrui-2026-12-22",
+      "source": "X",
+      "authorName": "Zara Zhang",
+      "authorHandle": "zarazhangrui",
+      "authorBio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "title": "Zara Zhang",
+      "suggestedTitle": "",
+      "suggestedSummary": "If you want to de-claude, try https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn\n\nPomelo fixes your AI slop.\n\nAs a Christmas present, I'll get Pomelo to redesign your website FOR FREE!\n\nLeave a comment with your website link + a note on how you'd like it to be improved https://t.co/nzaOD9z1UX\n\nTips for using https://t.co/uUZ70Je3Or, now that a lot of you guys are trying it:\n1. Give it some asset that you want to redesign. Could be a website link, an HTML file, a PPT, a PDF, a document... and add a line or two about how you want it to look better (e.g make this more minimalist/cuter)\n2. DO NOT PASTE IN A LONG PROMPT WRITTEN BY ANOTHER AI. Pomelo works by visual prompting\n3. Always pick at least one reference. Recommend to pick 2-5 references. For a unified look, pick references of similar vibes\n4. Continue to iterate after the first result. If you don't like the look, start a new session with the same prompt but a different set of references. Sometimes it takes a few tries, but I usually end up with something that's really \"wow\"",
+      "tweets": [
+        {
+          "url": "https://x.com/zarazhangrui/status/2135197012866093109",
+          "text": "If you want to de-claude, try https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn",
+          "likes": 17,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/zarazhangrui/status/2135148222243082495",
+          "text": "Pomelo fixes your AI slop.\n\nAs a Christmas present, I'll get Pomelo to redesign your website FOR FREE!\n\nLeave a comment with your website link + a note on how you'd like it to be improved https://t.co/nzaOD9z1UX",
+          "likes": 30,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/zarazhangrui/status/2134918136226807941",
+          "text": "Tips for using https://t.co/uUZ70Je3Or, now that a lot of you guys are trying it:\n1. Give it some asset that you want to redesign. Could be a website link, an HTML file, a PPT, a PDF, a document... and add a line or two about how you want it to look better (e.g make this more minimalist/cuter)\n2. DO NOT PASTE IN A LONG PROMPT WRITTEN BY ANOTHER AI. Pomelo works by visual prompting\n3. Always pick at least one reference. Recommend to pick 2-5 references. For a unified look, pick references of similar vibes\n4. Continue to iterate after the first result. If you don't like the look, start a new session with the same prompt but a different set of references. Sometimes it takes a few tries, but I usually end up with something that's really \"wow\"",
+          "likes": 65,
+          "retweets": 1
+        }
+      ],
+      "publishedAt": "2026-12-22T02:13:32.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "petergyang-2026-12-22",
+      "source": "X",
+      "authorName": "Peter Yang",
+      "authorHandle": "petergyang",
+      "authorBio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "title": "Peter Yang",
+      "suggestedTitle": "",
+      "suggestedSummary": "We’ve discovered the secret Dutch RPG town in Japan and it’s incredible cc @BillyM2k https://t.co/qAbZKJUCNP\n\nI love that everyone can spin up personal apps now and ship amazing open source tools (and yes, 3D demos).\n\nBut I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team.\n\nIf anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services).\n\nI'd love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?\n\nHere are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here: https://t.co/hIvetb115m",
+      "tweets": [
+        {
+          "url": "https://x.com/petergyang/status/2135208996432990707",
+          "text": "We’ve discovered the secret Dutch RPG town in Japan and it’s incredible cc @BillyM2k https://t.co/qAbZKJUCNP",
+          "likes": 6,
+          "retweets": 1
+        },
+        {
+          "url": "https://x.com/petergyang/status/2135178547841114533",
+          "text": "I love that everyone can spin up personal apps now and ship amazing open source tools (and yes, 3D demos).\n\nBut I think it's harder than ever now to build a real business from pure software if you're a solo builder or bootstrapped team.\n\nIf anything, I'm seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services).\n\nI'd love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?",
+          "likes": 179,
+          "retweets": 4
+        },
+        {
+          "url": "https://x.com/petergyang/status/2135156368684495254",
+          "text": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here: https://t.co/hIvetb115m",
+          "likes": 260,
+          "retweets": 14
+        }
+      ],
+      "publishedAt": "2026-12-22T03:01:09.000Z",
+      "category": "builderInsights"
+    }
+  ],
+  "podcastHighlights": [
+    {
+      "id": "httpswwwyout-2026-12-22",
+      "source": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "suggestedTitle": "",
+      "suggestedSummary": "",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "category": "podcastHighlights"
+    }
+  ],
+  "blogUpdates": [],
+  "metadata": {
+    "totalBuilders": 18,
+    "totalTweets": 39,
+    "totalPodcasts": 1,
+    "totalBlogs": 0,
+    "generatedAt": "2026-12-22T20:05:41.771Z",
+    "estimatedReadTime": "8 分"
+  }
+}
