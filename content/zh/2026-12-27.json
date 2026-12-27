@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-27",
+  "lang": "zh",
+  "summary": "",
+  "builderInsights": [
+    {
+      "id": "thsottiaux-2026-12-27",
+      "source": "X",
+      "authorName": "Thibault Sottiaux",
+      "authorHandle": "thsottiaux",
+      "authorBio": "Codex & ChatGPT @OpenAI",
+      "title": "Thibault Sottiaux",
+      "suggestedTitle": "",
+      "suggestedSummary": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do\n\nPlus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr\n\nGive it 15 mins, should be all set",
+      "tweets": [
+        {
+          "url": "https://x.com/thsottiaux/status/2137032230476333092",
+          "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+          "likes": 7788,
+          "retweets": 190
+        },
+        {
+          "url": "https://x.com/thsottiaux/status/2136995950824673692",
+          "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
+          "likes": 13447,
+          "retweets": 755
+        },
+        {
+          "url": "https://x.com/thsottiaux/status/2136950577896870018",
+          "text": "Give it 15 mins, should be all set",
+          "likes": 3843,
+          "retweets": 64
+        }
+      ],
+      "publishedAt": "2026-12-27T03:46:02.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "trq212-2026-12-27",
+      "source": "X",
+      "authorName": "Thariq",
+      "authorHandle": "trq212",
+      "authorBio": "at your service @openai, formerly Claude Code @anthropicai",
+      "title": "Thariq",
+      "suggestedTitle": "",
+      "suggestedSummary": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once\n\nI remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just wouldn't. It could only think about the task in front of it. https://t.co/nvyWl7a3XQ\n\nan example output https://t.co/Ersf44EmxP\n\na prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+      "tweets": [
+        {
+          "url": "https://x.com/trq212/status/2136965333894443166",
+          "text": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once\n\nI remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just wouldn't. It could only think about the task in front of it. https://t.co/nvyWl7a3XQ",
+          "likes": 1407,
+          "retweets": 41
+        },
+        {
+          "url": "https://x.com/trq212/status/2136923893533376975",
+          "text": "an example output https://t.co/Ersf44EmxP",
+          "likes": 476,
+          "retweets": 6
+        },
+        {
+          "url": "https://x.com/trq212/status/2136923689232855137",
+          "text": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+          "likes": 14222,
+          "retweets": 552
+        }
+      ],
+      "publishedAt": "2026-12-26T23:20:13.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "rauchg-2026-12-27",
+      "source": "X",
+      "authorName": "Guillermo Rauch",
+      "authorHandle": "rauchg",
+      "authorBio": "@vercel CEO",
+      "title": "Guillermo Rauch",
+      "suggestedTitle": "",
+      "suggestedSummary": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of.\n\nWhat no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to production, maintain, and sweat the details of.\n\nEven the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface. \n\nEach thing you 'release' or dependency you replace is a mini-pandora box. From securing the supply chain of the program, through the release lifecycle, to keeping up with the most dynamic security landscape in history (think: post-quantum cryptography), to thoroughly enunciating its invariants and proving them.\n\nThe alpha seems to be in producing one of these miracles and seeing them all the way through.\n\n\"You should not own a brain, it's too dangerous! Imagine what it could do.\"",
+      "tweets": [
+        {
+          "url": "https://x.com/rauchg/status/2136922186317496670",
+          "text": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of.\n\nWhat no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to production, maintain, and sweat the details of.\n\nEven the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface. \n\nEach thing you 'release' or dependency you replace is a mini-pandora box. From securing the supply chain of the program, through the release lifecycle, to keeping up with the most dynamic security landscape in history (think: post-quantum cryptography), to thoroughly enunciating its invariants and proving them.\n\nThe alpha seems to be in producing one of these miracles and seeing them all the way through.",
+          "likes": 1187,
+          "retweets": 53
+        },
+        {
+          "url": "https://x.com/rauchg/status/2136913902185402858",
+          "text": "\"You should not own a brain, it's too dangerous! Imagine what it could do.\"",
+          "likes": 5004,
+          "retweets": 539
+        }
+      ],
+      "publishedAt": "2026-12-26T20:28:45.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "amasad-2026-12-27",
+      "source": "X",
+      "authorName": "Amjad Masad",
+      "authorHandle": "amasad",
+      "authorBio": "ceo @replit. civilizationist",
+      "title": "Amjad Masad",
+      "suggestedTitle": "",
+      "suggestedSummary": "Pay 3,000 years worth of taxes with interest. https://t.co/Ppn9ZH3qIv",
+      "tweets": [
+        {
+          "url": "https://x.com/amasad/status/2136965250339737744",
+          "text": "Pay 3,000 years worth of taxes with interest. https://t.co/Ppn9ZH3qIv",
+          "likes": 1187,
+          "retweets": 22
+        }
+      ],
+      "publishedAt": "2026-12-26T23:19:53.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "bcherny-2026-12-27",
+      "source": "X",
+      "authorName": "Boris Cherny",
+      "authorHandle": "bcherny",
+      "authorBio": "Claude @anthropicai",
+      "title": "Boris Cherny",
+      "suggestedTitle": "",
+      "suggestedSummary": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
+      "tweets": [
+        {
+          "url": "https://x.com/bcherny/status/2136982002243101156",
+          "text": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
+          "likes": 1025,
+          "retweets": 39
+        }
+      ],
+      "publishedAt": "2026-12-27T00:26:27.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "levie-2026-12-27",
+      "source": "X",
+      "authorName": "Aaron Levie",
+      "authorHandle": "levie",
+      "authorBio": "ceo @box - your business lives in content. unleash it with AI",
+      "title": "Aaron Levie",
+      "suggestedTitle": "",
+      "suggestedSummary": "There’s never been a point in technology history where two extremely similar teams, with roughly the same budget, and the same level of talent, could have a 10-20x difference in output simply based on the choices they make in their tech and processes.\n\nThe underlying technology, workflows, and systems that are implemented to empower people to be able to work with agents are driving the greatest gap in execution that we’ve ever seen. Your model and harness, how you test and review code, your ability to parallelize agentic work, the ability to give agents the right context, and a few other choices are having night and day differences in output right now.\n\nWe're at a point, increasingly, where you can effectively guess a team or company's tech stack simply by looking at their velocity. Or, conversely, you can understand how quickly or slowly they're going to be based on their choices in architecture. \n\nIn 2027, this is going to show up as a major driver in differences in the kinds of output that teams and companies get from AI. The differences were conceptual in 2025, just showing I ital signs of what this would look like in 2026, and will be stark by 2027.\n\nIf you get to design your processes from scratch it’s an amazing advantage right now. For everyone else the project is to adopt the best practices from the teams doing it the best as quickly as possible.",
+      "tweets": [
+        {
+          "url": "https://x.com/levie/status/2136848546066206939",
+          "text": "There’s never been a point in technology history where two extremely similar teams, with roughly the same budget, and the same level of talent, could have a 10-20x difference in output simply based on the choices they make in their tech and processes.\n\nThe underlying technology, workflows, and systems that are implemented to empower people to be able to work with agents are driving the greatest gap in execution that we’ve ever seen. Your model and harness, how you test and review code, your ability to parallelize agentic work, the ability to give agents the right context, and a few other choices are having night and day differences in output right now.\n\nWe're at a point, increasingly, where you can effectively guess a team or company's tech stack simply by looking at their velocity. Or, conversely, you can understand how quickly or slowly they're going to be based on their choices in architecture. \n\nIn 2027, this is going to show up as a major driver in differences in the kinds of output that teams and companies get from AI. The differences were conceptual in 2025, just showing I ital signs of what this would look like in 2026, and will be stark by 2027.\n\nIf you get to design your processes from scratch it’s an amazing advantage right now. For everyone else the project is to adopt the best practices from the teams doing it the best as quickly as possible.",
+          "likes": 740,
+          "retweets": 64
+        }
+      ],
+      "publishedAt": "2026-12-26T15:36:08.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "swyx-2026-12-27",
+      "source": "X",
+      "authorName": "Swyx",
+      "authorHandle": "swyx",
+      "authorBio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "title": "Swyx",
+      "suggestedTitle": "",
+      "suggestedSummary": "elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024.\n\nmost social media received wisdom is cargo culting\n\n\"last post went viral because we turned around three times and sneezed when mercury was in retrograde\" \n\nfuck that life. poast your best shit at all times in ways that future you would be proud. the lion does not concern himself with the posting habits of sheep.\n\nelon confirms https://t.co/4ZlOswNLxD",
+      "tweets": [
+        {
+          "url": "https://x.com/swyx/status/2136772170483482774",
+          "text": "elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024.\n\nmost social media received wisdom is cargo culting\n\n\"last post went viral because we turned around three times and sneezed when mercury was in retrograde\" \n\nfuck that life. poast your best shit at all times in ways that future you would be proud. the lion does not concern himself with the posting habits of sheep.",
+          "likes": 198,
+          "retweets": 6
+        },
+        {
+          "url": "https://x.com/swyx/status/2136771265012904264",
+          "text": "elon confirms https://t.co/4ZlOswNLxD",
+          "likes": 2,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-26T10:32:39.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "petergyang-2026-12-27",
+      "source": "X",
+      "authorName": "Peter Yang",
+      "authorHandle": "petergyang",
+      "authorBio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "title": "Peter Yang",
+      "suggestedTitle": "",
+      "suggestedSummary": "The new Harry Potter is super great, just 2 episodes in and I like it much more than the first movie\n\nI do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design). \n\nI do most of my iterations in the canvas before telling Claude to build the app or feature (the building part is easy now!)\n\nKinda surprising neither Codex nor Antigravity have this built-in design functionality.\n\nI talk more about it in this video: https://t.co/qU0QXBxwtd\n\nBest model of 2026: Gemini 4 Neon\nBest agent of 2026: Grok @bot",
+      "tweets": [
+        {
+          "url": "https://x.com/petergyang/status/2137042084158906650",
+          "text": "The new Harry Potter is super great, just 2 episodes in and I like it much more than the first movie",
+          "likes": 110,
+          "retweets": 3
+        },
+        {
+          "url": "https://x.com/petergyang/status/2137030602838958093",
+          "text": "I do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design). \n\nI do most of my iterations in the canvas before telling Claude to build the app or feature (the building part is easy now!)\n\nKinda surprising neither Codex nor Antigravity have this built-in design functionality.\n\nI talk more about it in this video: https://t.co/qU0QXBxwtd",
+          "likes": 34,
+          "retweets": 2
+        },
+        {
+          "url": "https://x.com/petergyang/status/2136993938712174894",
+          "text": "Best model of 2026: Gemini 4 Neon\nBest agent of 2026: Grok @bot",
+          "likes": 934,
+          "retweets": 59
+        }
+      ],
+      "publishedAt": "2026-12-27T04:25:11.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "zarazhangrui-2026-12-27",
+      "source": "X",
+      "authorName": "Zara Zhang",
+      "authorHandle": "zarazhangrui",
+      "authorBio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+      "title": "Zara Zhang",
+      "suggestedTitle": "",
+      "suggestedSummary": "2027年は日本語での発信を増やそうと思い、新しいアカウントを始めました！\n\nAIの活用法や、シリコンバレーで今起きていることを書いていきます。よかったらフォローしてください。よろしくお願いします！@zarazhangjp \n\n👇 https://t.co/i9YVAmovU2\n\nTry now: https://t.co/oSAvFHum2Z\n\nI forgot to mention, when you sign up for Pomelo now you’ll get \n- $30 in free credits (enough to make quite a few nice things)\n- Free domain &amp; hosting \n- Connect sites to your own domains for free\n\nHave fun playing! https://t.co/gp9MGEKNFI",
+      "tweets": [
+        {
+          "url": "https://x.com/zarazhangrui/status/2136992046368121249",
+          "text": "2027年は日本語での発信を増やそうと思い、新しいアカウントを始めました！\n\nAIの活用法や、シリコンバレーで今起きていることを書いていきます。よかったらフォローしてください。よろしくお願いします！@zarazhangjp \n\n👇 https://t.co/i9YVAmovU2",
+          "likes": 62,
+          "retweets": 1
+        },
+        {
+          "url": "https://x.com/zarazhangrui/status/2136889101190369507",
+          "text": "Try now: https://t.co/oSAvFHum2Z",
+          "likes": 2,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/zarazhangrui/status/2136887900273086535",
+          "text": "I forgot to mention, when you sign up for Pomelo now you’ll get \n- $30 in free credits (enough to make quite a few nice things)\n- Free domain &amp; hosting \n- Connect sites to your own domains for free\n\nHave fun playing! https://t.co/gp9MGEKNFI",
+          "likes": 62,
+          "retweets": 4
+        }
+      ],
+      "publishedAt": "2026-12-27T01:06:21.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "thenanyu-2026-12-27",
+      "source": "X",
+      "authorName": "Nan Yu",
+      "authorHandle": "thenanyu",
+      "authorBio": "codex @openai. prev @linear",
+      "title": "Nan Yu",
+      "suggestedTitle": "",
+      "suggestedSummary": "Very sensible regulation would be to disclose AI agents in user comms. \n\nI’m perfectly fine talking to AI support in most cases but it should be mandatory to be transparent about it.\n\nHas wide ranging implications for things like reply bots and uhh… paid content subscriptions https://t.co/NhGIM3wT3J",
+      "tweets": [
+        {
+          "url": "https://x.com/thenanyu/status/2136891860962693282",
+          "text": "Very sensible regulation would be to disclose AI agents in user comms. \n\nI’m perfectly fine talking to AI support in most cases but it should be mandatory to be transparent about it.\n\nHas wide ranging implications for things like reply bots and uhh… paid content subscriptions https://t.co/NhGIM3wT3J",
+          "likes": 31,
+          "retweets": 0
+        }
+      ],
+      "publishedAt": "2026-12-26T18:28:15.000Z",
+      "category": "builderInsights"
+    },
+    {
+      "id": "nikunj-2026-12-27",
+      "source": "X",
+      "authorName": "Nikunj Kothari",
+      "authorHandle": "nikunj",
+      "authorBio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "title": "Nikunj Kothari",
+      "suggestedTitle": "",
+      "suggestedSummary": "Lists to a VC 🤝 Benchmarks to a frontier lab 🤝 GitHub stars to a devtools startup 🤝 CARR to an AI startup 🤝 Market maps to a struggling startup 🤝 \"Oversubscribed\" to a round that's still open\n\nWhat else?\n\n⛵ https://t.co/xFGOZAeGKz\n\nIf I was an AE trying to sell to the labs, I’d just pose as a friendly real estate agent at homes &gt;$5M in the Bay Area 😅",
+      "tweets": [
+        {
+          "url": "https://x.com/nikunj/status/2137027994065731837",
+          "text": "Lists to a VC 🤝 Benchmarks to a frontier lab 🤝 GitHub stars to a devtools startup 🤝 CARR to an AI startup 🤝 Market maps to a struggling startup 🤝 \"Oversubscribed\" to a round that's still open\n\nWhat else?",
+          "likes": 17,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/nikunj/status/2136854849962779069",
+          "text": "⛵ https://t.co/xFGOZAeGKz",
+          "likes": 124,
+          "retweets": 0
+        },
+        {
+          "url": "https://x.com/nikunj/status/2136824306747511280",
+          "text": "If I was an AE trying to sell to the labs, I’d just pose as a friendly real estate agent at homes &gt;$5M in the Bay Area 😅",
+          "likes": 73,
+          "retweets": 1
+        }
+      ],
+      "publishedAt": "2026-12-27T03:29:12.000Z",
+      "category": "builderInsights"
+    }
+  ],
+  "podcastHighlights": [
+    {
+      "id": "httpswwwyout-2026-12-27",
+      "source": "Latent Space",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "suggestedTitle": "",
+      "suggestedSummary": "",
+      "publishedAt": "2026-12-26T23:44:20.000Z",
+      "category": "podcastHighlights"
+    }
+  ],
+  "blogUpdates": [],
+  "metadata": {
+    "totalBuilders": 11,
+    "totalTweets": 23,
+    "totalPodcasts": 1,
+    "totalBlogs": 0,
+    "generatedAt": "2026-12-27T18:38:45.278Z",
+    "estimatedReadTime": "6 分钟"
+  }
+}
